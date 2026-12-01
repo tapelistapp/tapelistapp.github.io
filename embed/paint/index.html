@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paint calculator | TapeList</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://tapelistapp.github.io/paint-calculator/">
+<base target="_blank">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+body{background:var(--card);margin:0}
+.ew{padding:12px}
+.ew h1{font-size:18px;margin:0 0 10px;color:var(--navy-2)}
+.calc{gap:12px} .calc .card{padding:14px} .result{border-color:transparent}
+@media (max-width:640px){.calc{grid-template-columns:1fr}}
+.ef{font-size:12px;color:var(--muted);margin:8px 2px 0} .ef a{color:var(--muted)}
+</style>
+<script>window.CALC = 'paint'; window.PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dembed%26utm_medium%3Dwidget%26utm_campaign%3Dembed_paint';</script>
+<script src="/assets/calc.js" defer></script>
+<script src="/assets/ui.js" defer></script>
+</head>
+<body>
+<div class="ew">
+  <h1>How much paint do I need?</h1>
+<div class="calc">
+    <form class="card" id="form" onsubmit="return false">
+      <div class="seg" role="group" aria-label="Units"><button type="button" id="u-ft" aria-pressed="true">Feet</button><button type="button" id="u-m" aria-pressed="false">Metres</button></div>
+      <div class="row3">
+        <div class="field"><label for="len">Length</label><input id="len" type="text" inputmode="decimal" placeholder="14'" autocomplete="off"></div>
+        <div class="field"><label for="wid">Width</label><input id="wid" type="text" inputmode="decimal" placeholder="12'" autocomplete="off"></div>
+        <div class="field"><label for="hgt">Wall height</label><input id="hgt" type="text" inputmode="decimal" placeholder="8'" autocomplete="off"></div>
+      </div>
+      <p class="field hint unit-hint" style="margin-top:-6px">feet and inches, e.g. 12' 6" or 12.5</p>
+      <div class="row3">
+        <div class="field"><label for="doors">Doors</label><input id="doors" type="number" min="0" max="20" value="1"><span class="hint">32 x 80 in</span></div>
+        <div class="field"><label for="windows">Windows</label><input id="windows" type="number" min="0" max="30" value="1"><span class="hint">36 x 48 in</span></div>
+        <div class="field"><label for="coats">Coats</label><select id="coats"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" id="ceil" checked> Paint the ceiling too</label>
+      <label class="check"><input type="checkbox" id="primer"> Primer (new drywall or a patched wall)</label>
+    </form>
+    <div class="card result" id="out" aria-live="polite"></div>
+  </div>
+
+  <p class="ef">Paint calculator by <a href="https://tapelistapp.github.io/paint-calculator/?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=embed_paint">TapeList</a>. The amounts are an estimate: check the label before you buy.</p>
+</div>
+<script>
+(function(){var last=0;function send(){var h=document.documentElement.scrollHeight;if(h!==last){last=h;try{parent.postMessage({tapelistHeight:h,calc:'paint'},'*');}catch(e){}}}
+window.addEventListener('load',send);new MutationObserver(send).observe(document.body,{childList:true,subtree:true});window.addEventListener('resize',send);})();
+</script>
+</body>
+</html>
