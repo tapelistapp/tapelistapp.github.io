@@ -140,3 +140,7 @@ footer a { color: var(--muted); }
 .vgrid .video .play { width: 44px; height: 44px; }
 .vgrid .video .play::after { left: 17px; top: 13px; border-width: 9px 0 9px 14px; }
 .vgrid figcaption { font-size: 14px; line-height: 1.35; color: var(--ink); }
+
+/* updated line under h1 */
+.updated{color:var(--muted);font-size:14px;margin:0 0 14px}
+.article code{overflow-wrap:anywhere;word-break:break-word}

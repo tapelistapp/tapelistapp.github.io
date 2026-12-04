@@ -84,13 +84,51 @@
     out.innerHTML = html;
   }
 
+
+  /* Room in the address: ?length=12&width=12&height=8&doors=1&windows=1&coats=2&ceiling=1&primer=0&waste=10&units=m
+     Lets a link (from a person or an AI assistant) open the calculator with the room already filled in. */
+  var KEYS = { length: 'len', width: 'wid', height: 'hgt', doors: 'doors', windows: 'windows', coats: 'coats', waste: 'waste' };
+  function readParams() {
+    var q = new URLSearchParams(location.search), any = false;
+    if (q.get('units') === 'm') { setUnits(true); any = true; }
+    Object.keys(KEYS).forEach(function (k) {
+      var el = $(KEYS[k]), v = q.get(k);
+      if (el && v !== null && v !== '') {
+        if (el.tagName === 'SELECT') {
+          var ok = [].some.call(el.options, function (o) { return (o.value || o.text) === v; });
+          if (ok) el.value = v;
+        } else el.value = v;
+        any = true;
+      }
+    });
+    [['ceiling', 'ceil'], ['primer', 'primer']].forEach(function (p) {
+      var el = $(p[1]), v = q.get(p[0]);
+      if (el && v !== null) { el.checked = !(v === '0' || v === 'false' || v === 'no'); any = true; }
+    });
+    return any;
+  }
+  function writeParams() {
+    if (!window.history || !history.replaceState) return;
+    var q = new URLSearchParams(location.search);
+    Object.keys(KEYS).forEach(function (k) {
+      var el = $(KEYS[k]);
+      if (el && el.value.trim() !== '') q.set(k, el.value.trim()); else q.delete(k);
+    });
+    [['ceiling', 'ceil'], ['primer', 'primer']].forEach(function (p) { var el = $(p[1]); if (el) q.set(p[0], el.checked ? '1' : '0'); });
+    if (metric) q.set('units', 'm'); else q.delete('units');
+    var s = q.toString();
+    try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {}
+  }
+
   var run = function () { (window.CALC === 'drywall' ? runDrywall : runPaint)(); };
   document.addEventListener('DOMContentLoaded', function () {
     $('u-ft').addEventListener('click', function () { setUnits(false); });
     $('u-m').addEventListener('click', function () { setUnits(true); });
     document.querySelectorAll('#form input, #form select').forEach(function (el) {
       el.addEventListener('input', run); el.addEventListener('change', run);
+      el.addEventListener('change', writeParams);
     });
+    readParams();
     run();
   });
 })();

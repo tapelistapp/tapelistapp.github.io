@@ -1,0 +1,32 @@
+# TapeList
+
+> Free paint and drywall calculators and short, answer-first guides for US and Canadian rooms. Every answer is given in the cans and sheets a store sells (quarts, gallons, 5-gallon pails; 4 x 8, 4 x 10 and 54 in x 12 ft sheets), and every page shows how it was counted. Made by TheGreenStudio, the developers of the free Android app TapeList (no ads, no account, works offline).
+
+How the numbers are counted: paint covers 9.2 m² per litre per coat (about 375 sq ft per US gallon), primer 8.6 m² per litre, plus 10% for loss. A door is 32 x 80 in, a window 36 x 48 in. Cans are picked to leave the least paint over: a quart holds 0.887 L, a gallon 3.66 L, a pail 18 L. Drywall: half of each opening is subtracted, 10% waste, 1 screw per sq ft (ceiling x1.3), joint compound 0.45 L per m² of board.
+
+Link to a room already filled in: https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m). Drywall: https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
+
+## Calculators
+- [Paint calculator](https://tapelistapp.github.io/paint-calculator/): walls, ceiling and primer in quarts, gallons and pails; table for common room sizes
+- [Drywall calculator](https://tapelistapp.github.io/drywall-calculator/): sheets by wall height, screws, joint compound
+
+## Paint guides
+- [Paint for a 10x10 room](https://tapelistapp.github.io/how-much-paint-10x10-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
+- [Paint for a 12x12 room](https://tapelistapp.github.io/how-much-paint-12x12-room/): 2 gallons + 1 quart for two coats, ceiling 1 gallon
+- [Paint for a bathroom](https://tapelistapp.github.io/how-much-paint-bathroom/): 5x8 with 1 door, 1 gallon + 1 quart for two coats; with a tiled tub surround, 1 gallon
+- [Paint for a hallway](https://tapelistapp.github.io/how-much-paint-hallway/): 4x15 with 3 doors, 2 gallons for two coats
+- [Paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/): table for 8, 9 and 10 ft walls
+- [Paint for an accent wall](https://tapelistapp.github.io/how-much-paint-accent-wall/): one wall, 2 and 3 coats
+- [Ceiling paint](https://tapelistapp.github.io/how-much-paint-ceiling/): by room size, 1 and 2 coats
+- [Primer](https://tapelistapp.github.io/how-much-primer/): new drywall and patched walls
+
+## Drywall and trim guides
+- [Drywall tape](https://tapelistapp.github.io/how-much-drywall-tape/): feet of tape and rolls
+- [Joint compound](https://tapelistapp.github.io/how-much-joint-compound/): litres and pails
+- [Baseboard](https://tapelistapp.github.io/how-much-baseboard/): pieces of 8 ft and 16 ft
+
+## Optional
+- [Free calculator for your website](https://tapelistapp.github.io/calculator-widget/): copy-paste embed, no ads or tracking
+- [TapeList on Google Play](https://play.google.com/store/apps/details?id=io.github.tapelistapp)
+- [TapeList on YouTube](https://www.youtube.com/@TapeListApp): one-minute videos for each room size
+- [Privacy](https://tapelistapp.github.io/privacy/)
