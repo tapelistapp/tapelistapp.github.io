@@ -12,7 +12,10 @@ Link to a room already filled in: https://tapelistapp.github.io/paint-calculator
 
 ## Paint guides
 - [Paint for a 10x10 room](https://tapelistapp.github.io/how-much-paint-10x10-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
+- [Paint for a 10x12 room](https://tapelistapp.github.io/how-much-paint-10x12-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
 - [Paint for a 12x12 room](https://tapelistapp.github.io/how-much-paint-12x12-room/): 2 gallons + 1 quart for two coats, ceiling 1 gallon
+- [Paint for a 16x14 room](https://tapelistapp.github.io/how-much-paint-16x14-room/): 3 gallons for two coats (8 ft walls, 1 door, 2 windows), ceiling 2 gallons
+- [Paint calculator in gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/): litres-to-cans table; add at most one quart
 - [Paint for a bathroom](https://tapelistapp.github.io/how-much-paint-bathroom/): 5x8 with 1 door, 1 gallon + 1 quart for two coats; with a tiled tub surround, 1 gallon
 - [Paint for a hallway](https://tapelistapp.github.io/how-much-paint-hallway/): 4x15 with 3 doors, 2 gallons for two coats
 - [Paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/): table for 8, 9 and 10 ft walls
@@ -24,6 +27,9 @@ Link to a room already filled in: https://tapelistapp.github.io/paint-calculator
 - [Drywall tape](https://tapelistapp.github.io/how-much-drywall-tape/): feet of tape and rolls
 - [Joint compound](https://tapelistapp.github.io/how-much-joint-compound/): litres and pails
 - [Baseboard](https://tapelistapp.github.io/how-much-baseboard/): pieces of 8 ft and 16 ft
+
+## About
+- [About TapeList and how it counts](https://tapelistapp.github.io/about/): who makes it (TheGreenStudio, Calgary), no ads or tracking, every rule behind the numbers
 
 ## Optional
 - [Free calculator for your website](https://tapelistapp.github.io/calculator-widget/): copy-paste embed, no ads or tracking
