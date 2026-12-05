@@ -22,6 +22,7 @@ Link to a room already filled in: https://tapelistapp.github.io/paint-calculator
 - [Paint calculator in gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/): litres-to-cans table; add at most one quart
 - [Paint for a bathroom](https://tapelistapp.github.io/how-much-paint-bathroom/): 5x8 with 1 door, 1 gallon + 1 quart for two coats; with a tiled tub surround, 1 gallon
 - [Paint for a hallway](https://tapelistapp.github.io/how-much-paint-hallway/): 4x15 with 3 doors, 2 gallons for two coats
+- [Paint for a whole apartment](https://tapelistapp.github.io/how-much-paint-apartment/): two-bedroom example, about 32 L of wall paint and 12 L of ceiling paint; round once per colour
 - [Paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/): table for 8, 9 and 10 ft walls
 - [Paint for an accent wall](https://tapelistapp.github.io/how-much-paint-accent-wall/): one wall, 2 and 3 coats
 - [Ceiling paint](https://tapelistapp.github.io/how-much-paint-ceiling/): by room size, 1 and 2 coats
