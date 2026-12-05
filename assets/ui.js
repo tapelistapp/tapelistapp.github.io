@@ -51,8 +51,8 @@
     html += '</ul>';
     html += '<p class="why"><b>Why this amount?</b> Walls: perimeter ' + (metric ? fmt(r.perim * C.FT, 2) + ' m' : fmt(r.perim, 1) + ' ft') +
       ' × height = ' + area(r.gross) + ', minus doors and windows ' + area(r.openings) + ' = ' + area(r.walls) +
-      '. Paint covers about 375 sq ft per gallon per coat (9.2 m² per litre, the average of popular paint labels), plus 10% for loss and cutting in. ' +
-      'Cans are chosen to leave the least paint over: a quart is at least 0.887 L, a gallon 3.66 L, a 5-gallon pail 18 L.</p>';
+      '. Paint covers about 375 sq ft per gallon per coat (9.2 m² per litre, a little below what paint labels promise, to allow for real walls), plus 10% for loss and cutting in. ' +
+      'Cans: whole gallons plus at most one quart, a 5-gallon pail above 3 gallons + 1 quart; a gallon can is counted as 3.66 L, a quart as 0.887 L, a pail as 18 L. Check the litres on your can.</p>';
     html += '<div class="promo"><p>Rooms with closets, an accent wall, drywall, baseboard and trim, and the whole house in one shopping list: that is what the app does, free and without ads.</p>' +
       '<a class="btn" href="' + window.PLAY_URL + '">Get TapeList on Google Play</a></div>';
     out.innerHTML = html;
