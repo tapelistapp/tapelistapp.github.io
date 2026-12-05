@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://tapelistapp.github.io/img/icon-192.png">
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "2026-12-04", "mainEntity": [{"@type": "Question", "name": "Who makes TapeList?", "acceptedAnswer": {"@type": "Answer", "text": "TheGreenStudio, a small independent app studio in Calgary, Alberta."}}, {"@type": "Question", "name": "How does TapeList calculate paint?", "acceptedAnswer": {"@type": "Answer", "text": "Paint covers 9.2 m² per litre per coat (about 375 sq ft per gallon), plus 10% for loss; doors and windows are subtracted; the result is rounded to quarts, gallons and 5-gallon pails with the least paint left over."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "2026-12-04", "mainEntity": [{"@type": "Question", "name": "Who makes TapeList?", "acceptedAnswer": {"@type": "Answer", "text": "TheGreenStudio, a small independent app studio in Calgary, Alberta."}}, {"@type": "Question", "name": "How does TapeList calculate paint?", "acceptedAnswer": {"@type": "Answer", "text": "Paint covers 9.2 m² per litre per coat (about 375 sq ft per gallon), plus 10% for loss; doors and windows are subtracted; the result is rounded to quarts, gallons and 5-gallon pails with the least paint left over."}}], "publisher": {"@type": "Organization", "name": "TheGreenStudio", "url": "https://tapelistapp.github.io/about/"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "AboutPage", "url": "https://tapelistapp.github.io/about/", "name": "About TapeList", "dateModified": "2026-12-04", "about": {"@id": "https://tapelistapp.github.io/#org"}, "publisher": {"@type": "Organization", "@id": "https://tapelistapp.github.io/#org", "name": "TheGreenStudio", "address": {"@type": "PostalAddress", "addressLocality": "Calgary", "addressRegion": "AB", "addressCountry": "CA"}}}
@@ -26,7 +26,7 @@
 
 <section class="block"><div class="wrap article">
   <h1 style="font-size:clamp(28px,4.5vw,40px);margin:0 0 8px;line-height:1.15">About TapeList and how it counts</h1>
-  <p class="updated">Updated <time datetime="2026-12-04">December 4, 2026</time> &middot; TapeList by TheGreenStudio</p>
+  <p class="updated">Updated <time datetime="2026-12-04">December 4, 2026</time> &middot; By <a href="/about/">TheGreenStudio</a> &middot; <a href="/about/#how-we-count">How we count</a></p>
   <p class="sub">TapeList is a small, independent project by TheGreenStudio in Calgary, Alberta, Canada. It answers one question for a room: what to buy, in the cans, sheets and pieces the store sells.</p>
 
   <h2>Who makes it</h2>
@@ -35,7 +35,7 @@
   <p>Contact: <a href="mailto:tapelistmaterialscalculator@gmail.com">tapelistmaterialscalculator@gmail.com</a>. If a number looks wrong, write and say which page; we fix it and note the date at the top of the page.</p>
   <p>Elsewhere: <a href="https://play.google.com/store/apps/details?id=io.github.tapelistapp&amp;referrer=utm_source%3Dtapelist_site%26utm_medium%3Dweb%26utm_campaign%3Dabout">TapeList on Google Play</a> &middot; <a href="https://www.youtube.com/@TapeListApp">TapeList on YouTube</a> &middot; <a href="https://github.com/tapelistapp/tapelistapp.github.io">this site's source on GitHub</a></p>
 
-  <h2>How the numbers are counted</h2>
+  <h2 id="how-we-count">How the numbers are counted</h2>
   <p>Every page and the calculators use the same rules. They are averages from paint and drywall product labels; your can or box may say something slightly different, so check it before you buy.</p>
   <table>
     <thead><tr><th>What</th><th>Rule</th></tr></thead>
@@ -52,6 +52,15 @@
     </tbody>
   </table>
   <p>Each answer page shows its working step by step, and the calculators explain every line under "Why this amount?".</p>
+
+  <h2 id="sources">Where the can sizes and coverage come from</h2>
+  <p>Store listings in Canada show how different "gallon" and "quart" cans are. Some examples (checked December 2026):</p>
+  <ul>
+    <li>Gallon cans: 3.78 L (<a href="https://www.canadiantire.ca/en/pdp/easyflow-interior-latex-paint-flat-white-base-3-78-l-1-gallon-0488400p.html">EasyFlow at Canadian Tire</a>), 3.66 L (<a href="https://rona.ca/en/product/valspar-signature-366-l-semi-gloss-tintable-white-a-base-acrylic-interior-paint-and-primer-32075269">Valspar Signature A-base at RONA</a>), 3.64 L (<a href="https://homehardware.ca/en/364l-white-base-pearl-finish-interior-latex-paint/p/1828767">Beauti-Tone white base at Home Hardware</a>), 3.40 L (<a href="https://www.homedepot.ca/product/glidden-essentials-3-40-l-interior-flat-accent-base-paint-48106/1000541581">Glidden Essentials accent base at Home Depot</a>).</li>
+    <li>Quart cans: 946 mL (<a href="https://www.canadiantire.ca/en/pdp/premier-interior-walls-paint-superior-coverage-flat-quart-0487996p.html">Premier at Canadian Tire</a>), 887 mL (<a href="https://kent.ca/en/1015341">an 887 mL can at Kent</a>), 825 mL (<a href="https://www.homedepot.ca/product/glidden-premium-paint-primer-interior-flat-accent-base-825-ml/1000737150">Glidden Premium accent base at Home Depot</a>).</li>
+    <li>Coverage on the label: up to 40 m&sup2; for a 3.64 L can (Home Hardware listing above), up to 11 m&sup2; for a 946 mL quart (Premier listing above), about 11 m&sup2; per litre. That is the best case on a smooth, primed wall; we count 9.2 m&sup2; per litre to allow for real walls, rollers and cutting in.</li>
+  </ul>
+  <p>So TapeList counts a gallon can as 3.66 L and a quart as 0.887 L, close to the middle of what is sold, and adds 10%, which also covers the smaller fills. Your can's label wins: if it says less, buy a little more.</p>
 
   <h2>What it does not do</h2>
   <p>It does not price materials, pick colours or replace the instructions on the product. Textured walls, a big colour change and bare wood take more paint than the table says; prime first or add a coat.</p>
