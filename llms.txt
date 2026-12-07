@@ -4,7 +4,7 @@
 
 How the numbers are counted: paint covers 9.2 m² per litre per coat (about 375 sq ft per US gallon), primer 8.6 m² per litre, plus 10% for loss. A door is 32 x 80 in, a window 36 x 48 in. Paint 9.2 m² per litre is within or below the range on most labels (popular interior paints give about 350 to 450 sq ft per gallon, 8.6 to 11 m² per litre). Cans: whole gallons plus at most one quart, a 5-gallon pail above 3 gallons + 1 quart; a gallon can is counted as 3.66 L, a quart 0.887 L, a pail 18 L (Canadian gallon cans hold 3.4 to 3.78 L). Drywall: half of each opening is subtracted, 10% waste, 1 screw per sq ft (ceiling x1.3), joint compound 0.45 L per m² of board.
 
-Link to a room already filled in: https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m). Drywall: https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
+Link to a room already filled in: https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; your own prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars). Drywall: https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
 
 ## Calculators
 - [Paint calculator](https://tapelistapp.github.io/paint-calculator/): walls, ceiling and primer in quarts, gallons and pails; table for common room sizes

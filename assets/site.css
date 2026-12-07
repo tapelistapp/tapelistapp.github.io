@@ -144,3 +144,10 @@ footer a { color: var(--muted); }
 /* updated line under h1 */
 .updated{color:var(--muted);font-size:14px;margin:0 0 14px}
 .article code{overflow-wrap:anywhere;word-break:break-word}
+
+/* prices (optional) */
+.prices { margin: 4px 0 8px; border-top: 1px solid var(--line); padding-top: 10px; }
+.prices summary { cursor: pointer; font-weight: 600; color: var(--navy-2); padding: 6px 0; }
+.prices .hint { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+.buy .cost { display: block; font-weight: 600; font-size: 14px; color: var(--muted); text-align: right; }
+.total { display: flex; justify-content: space-between; font-weight: 800; font-size: 18px; padding: 8px 0 14px; border-top: 2px solid var(--line); }

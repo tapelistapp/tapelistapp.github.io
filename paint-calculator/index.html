@@ -87,6 +87,19 @@
       </div>
       <label class="check"><input type="checkbox" id="ceil" checked> Paint the ceiling too</label>
       <label class="check"><input type="checkbox" id="primer"> Primer (new drywall or a patched wall)</label>
+      <details class="prices" id="prices"><summary>Add prices (optional)</summary>
+        <p class="hint">Your store's prices. The total stays on this page and in the link; it is not sent anywhere.</p>
+        <div class="row3">
+          <div class="field"><label for="p-gal">Paint, gallon $</label><input id="p-gal" type="text" inputmode="decimal" placeholder="e.g. 54.99" autocomplete="off"></div>
+          <div class="field"><label for="p-qt">Paint, quart $</label><input id="p-qt" type="text" inputmode="decimal" placeholder="e.g. 22.99" autocomplete="off"></div>
+          <div class="field"><label for="p-pail">Paint, 5 gal pail $</label><input id="p-pail" type="text" inputmode="decimal" placeholder="e.g. 219" autocomplete="off"></div>
+        </div>
+        <div class="row3">
+          <div class="field"><label for="p-cgal">Ceiling paint, gallon $</label><input id="p-cgal" type="text" inputmode="decimal" placeholder="same as walls" autocomplete="off"></div>
+          <div class="field"><label for="p-prgal">Primer, gallon $</label><input id="p-prgal" type="text" inputmode="decimal" placeholder="e.g. 34.99" autocomplete="off"></div>
+          <div class="field"><label for="p-prpail">Primer, 5 gal pail $</label><input id="p-prpail" type="text" inputmode="decimal" placeholder="e.g. 139" autocomplete="off"></div>
+        </div>
+      </details>
     </form>
     <div class="card result" id="out" aria-live="polite"></div>
     <p class="hint" style="color:var(--muted);font-size:14px">The calculator runs in your browser: no ads, no cookies, no tracking, and nothing you type is sent anywhere.</p>

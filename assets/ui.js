@@ -33,8 +33,27 @@
     run();
   }
 
-  function li(what, sub, qty) {
-    return '<li><span class="what">' + what + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="qty">' + qty + '</span></li>';
+  function li(what, sub, qty, cost) {
+    return '<li><span class="what">' + what + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="qty">' + qty +
+      (cost ? '<span class="cost">' + cost + '</span>' : '') + '</span></li>';
+  }
+
+  /* Optional prices: the person types their store's prices; nothing is assumed or sent. */
+  function price(id) {
+    var el = $(id); if (!el) return NaN;
+    var t = el.value.replace(/[$\s]/g, '').replace(',', '.');
+    var v = t === '' ? NaN : Number(t);
+    el.classList.toggle('bad', t !== '' && !(v >= 0));
+    return v >= 0 ? v : NaN;
+  }
+  function money(x) { return '$' + x.toFixed(2); }
+  function anyPrice() { return ['p-gal', 'p-qt', 'p-pail', 'p-cgal', 'p-prgal', 'p-prpail'].some(function (id) { return $(id) && $(id).value.trim() !== ''; }); }
+  function cost(pack, pr) {
+    var need = [['gal', 'gallon'], ['qt', 'quart'], ['pail', 'pail']], sum = 0, missing = [];
+    need.forEach(function (n) {
+      if (pack[n[0]] > 0) { if (isFinite(pr[n[0]])) sum += pack[n[0]] * pr[n[0]]; else missing.push(n[1]); }
+    });
+    return missing.length ? { ok: false, text: 'add the ' + missing.join(' and ') + ' price' } : { ok: true, sum: sum, text: money(sum) };
   }
 
   function runPaint() {
@@ -44,11 +63,20 @@
     var r = C.paint({ lengthFt: L, widthFt: W, heightFt: H, doors: readInt('doors', 0, 20), windows: readInt('windows', 0, 30),
       coats: readInt('coats', 1, 4), ceiling: $('ceil').checked, primer: $('primer').checked });
     var coats = readInt('coats', 1, 4);
+    var priced = anyPrice(), costs = [];
+    var pw = { gal: price('p-gal'), qt: price('p-qt'), pail: price('p-pail') };
+    var pc = { gal: isFinite(price('p-cgal')) ? price('p-cgal') : pw.gal, qt: pw.qt, pail: pw.pail };
+    var pp = { gal: price('p-prgal'), qt: NaN, pail: price('p-prpail') };
+    function c(pack, pr) { if (!priced) return ''; var x = cost(pack, pr); costs.push(x); return x.text; }
     var html = '<h3>What to buy</h3><ul class="buy">';
-    html += li('Wall paint', area(r.walls) + ' of wall, ' + coats + (coats === 1 ? ' coat' : ' coats') + ', needs ' + vol(r.wallsL), C.cansText(r.wallsPack));
-    if ($('ceil').checked) html += li('Ceiling paint', area(r.ceil) + ' of ceiling, ' + coats + (coats === 1 ? ' coat' : ' coats') + ', needs ' + vol(r.ceilL), C.cansText(r.ceilPack));
-    if ($('primer').checked) html += li('Primer', 'one coat, needs ' + vol(r.primerL), C.cansText(r.primerPack));
+    html += li('Wall paint', area(r.walls) + ' of wall, ' + coats + (coats === 1 ? ' coat' : ' coats') + ', needs ' + vol(r.wallsL), C.cansText(r.wallsPack), c(r.wallsPack, pw));
+    if ($('ceil').checked) html += li('Ceiling paint', area(r.ceil) + ' of ceiling, ' + coats + (coats === 1 ? ' coat' : ' coats') + ', needs ' + vol(r.ceilL), C.cansText(r.ceilPack), c(r.ceilPack, pc));
+    if ($('primer').checked) html += li('Primer', 'one coat, needs ' + vol(r.primerL), C.cansText(r.primerPack), c(r.primerPack, pp));
     html += '</ul>';
+    if (priced) {
+      var all = costs.every(function (x) { return x.ok; });
+      html += '<p class="total"><span>Total, before tax</span><span>' + (all ? money(costs.reduce(function (a, x) { return a + x.sum; }, 0)) : 'add the missing prices') + '</span></p>';
+    }
     html += '<p class="why"><b>Why this amount?</b> Walls: perimeter ' + (metric ? fmt(r.perim * C.FT, 2) + ' m' : fmt(r.perim, 1) + ' ft') +
       ' × height = ' + area(r.gross) + ', minus doors and windows ' + area(r.openings) + ' = ' + area(r.walls) +
       '. Paint covers about 375 sq ft per gallon per coat (9.2 m² per litre, within or below the range on most paint labels, to allow for real walls), plus 10% for loss and cutting in. ' +
@@ -86,8 +114,10 @@
 
 
   /* Room in the address: ?length=12&width=12&height=8&doors=1&windows=1&coats=2&ceiling=1&primer=0&waste=10&units=m
+     (paint prices, optional: pgal, pqt, ppail, pcgal, prgal, prpail)
      Lets a link (from a person or an AI assistant) open the calculator with the room already filled in. */
-  var KEYS = { length: 'len', width: 'wid', height: 'hgt', doors: 'doors', windows: 'windows', coats: 'coats', waste: 'waste' };
+  var KEYS = { length: 'len', width: 'wid', height: 'hgt', doors: 'doors', windows: 'windows', coats: 'coats', waste: 'waste',
+    pgal: 'p-gal', pqt: 'p-qt', ppail: 'p-pail', pcgal: 'p-cgal', prgal: 'p-prgal', prpail: 'p-prpail' };
   function readParams() {
     var q = new URLSearchParams(location.search), any = false;
     if (q.get('units') === 'm') { setUnits(true); any = true; }
@@ -105,6 +135,7 @@
       var el = $(p[1]), v = q.get(p[0]);
       if (el && v !== null) { el.checked = !(v === '0' || v === 'false' || v === 'no'); any = true; }
     });
+    if ($('prices') && anyPrice()) $('prices').open = true;
     return any;
   }
   function writeParams() {
