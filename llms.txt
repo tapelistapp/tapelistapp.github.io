@@ -6,6 +6,8 @@ How the numbers are counted: paint covers 9.2 m² per litre per coat (about 375 
 
 Link to a room already filled in: https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; your own prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars). Drywall: https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
 
+Every page below also has a plain Markdown copy: add index.html.md to its URL, e.g. https://tapelistapp.github.io/why-paint-calculators-differ/index.html.md
+
 ## Calculators
 - [Paint calculator](https://tapelistapp.github.io/paint-calculator/): walls, ceiling and primer in quarts, gallons and pails; table for common room sizes
 - [Drywall calculator](https://tapelistapp.github.io/drywall-calculator/): sheets by wall height, screws, joint compound
