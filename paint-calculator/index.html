@@ -10,10 +10,10 @@
 <meta property="og:title" content="Paint calculator: how much paint do I need?">
 <meta property="og:description" content="Room size in, cans to buy out: gallons, quarts and pails for walls, ceiling and primer.">
 <meta property="og:image" content="https://tapelistapp.github.io/img/7-shopping-list.webp">
-<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/site.css?v=20261207b">
 <script>window.CALC = 'paint'; window.PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dtapelist_site%26utm_medium%3Dweb%26utm_campaign%3Dpaint_calculator';</script>
-<script src="/assets/calc.js?v=20261207" defer></script>
-<script src="/assets/ui.js?v=20261207" defer></script>
+<script src="/assets/calc.js?v=20261207b" defer></script>
+<script src="/assets/ui.js?v=20261207b" defer></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much paint do I need for a 12 x 12 room?", "acceptedAnswer": {"@type": "Answer", "text": "A 12 x 12 ft room with 8 ft walls, one door and one window has about 354 sq ft of wall. Two coats need about 7.9 litres (2.1 gallons) with 10% for loss, so buy 2 gallons and a quart. The ceiling takes one more gallon."}}, {"@type": "Question", "name": "How many square feet does a gallon of paint cover?", "acceptedAnswer": {"@type": "Answer", "text": "Labels on popular interior paints give about 350 to 450 sq ft per gallon can per coat on a smooth, primed wall. This calculator uses 375 sq ft (9.2 square metres per litre), within or below the range on most labels, and adds 10% for cutting in, loss and touch-ups."}}, {"@type": "Question", "name": "Do I need two coats of paint?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes. Two coats give an even colour and finish, and a colour change or a patched wall almost always needs two. One coat can be enough when you repaint the same colour over a sound wall."}}, {"@type": "Question", "name": "Should I subtract doors and windows?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A standard door is about 18 sq ft and a window about 12 sq ft. Leaving them in buys extra paint you will not use; the 10% margin already covers cutting in around them."}}], "dateModified": "2026-12-07", "publisher": {"@type": "Organization", "name": "TheGreenStudio", "url": "https://tapelistapp.github.io/about/"}}
 </script>
@@ -88,17 +88,19 @@
       <label class="check"><input type="checkbox" id="ceil" checked> Paint the ceiling too</label>
       <label class="check"><input type="checkbox" id="primer"> Primer (new drywall or a patched wall)</label>
       <details class="prices" id="prices"><summary>Add prices (optional)</summary>
-        <p class="hint">Your store's prices. The total stays on this page and in the link; it is not sent anywhere.</p>
-        <div class="row3">
-          <div class="field"><label for="p-gal">Paint, gallon $</label><input id="p-gal" type="text" inputmode="decimal" placeholder="e.g. 54.99" autocomplete="off"></div>
-          <div class="field"><label for="p-qt">Paint, quart $</label><input id="p-qt" type="text" inputmode="decimal" placeholder="e.g. 22.99" autocomplete="off"></div>
-          <div class="field"><label for="p-pail">Paint, 5 gal pail $</label><input id="p-pail" type="text" inputmode="decimal" placeholder="e.g. 219" autocomplete="off"></div>
-        </div>
-        <div class="row3">
-          <div class="field"><label for="p-cgal">Ceiling paint, gallon $</label><input id="p-cgal" type="text" inputmode="decimal" placeholder="same as walls" autocomplete="off"></div>
-          <div class="field"><label for="p-prgal">Primer, gallon $</label><input id="p-prgal" type="text" inputmode="decimal" placeholder="e.g. 34.99" autocomplete="off"></div>
-          <div class="field"><label for="p-prpail">Primer, 5 gal pail $</label><input id="p-prpail" type="text" inputmode="decimal" placeholder="e.g. 139" autocomplete="off"></div>
-        </div>
+        <p class="hint">Your store's prices. They are used only in your browser and kept in this page's link, so you can save or share it.</p>
+        <fieldset><legend>Paint</legend><div class="row3">
+          <div class="field"><label for="p-gal">Gallon $</label><input id="p-gal" type="text" inputmode="decimal" placeholder="54.99" autocomplete="off"></div>
+          <div class="field"><label for="p-qt">Quart $</label><input id="p-qt" type="text" inputmode="decimal" placeholder="22.99" autocomplete="off"></div>
+          <div class="field"><label for="p-pail">5 gal pail $</label><input id="p-pail" type="text" inputmode="decimal" placeholder="219" autocomplete="off"></div>
+        </div></fieldset>
+        <fieldset><legend>Ceiling paint, if a different product <small>(its quarts and pails use the paint prices)</small></legend><div class="row3">
+          <div class="field"><label for="p-cgal">Gallon $</label><input id="p-cgal" type="text" inputmode="decimal" placeholder="as paint" autocomplete="off"></div>
+        </div></fieldset>
+        <fieldset><legend>Primer</legend><div class="row3">
+          <div class="field"><label for="p-prgal">Gallon $</label><input id="p-prgal" type="text" inputmode="decimal" placeholder="34.99" autocomplete="off"></div>
+          <div class="field"><label for="p-prpail">5 gal pail $</label><input id="p-prpail" type="text" inputmode="decimal" placeholder="139" autocomplete="off"></div>
+        </div></fieldset>
       </details>
     </form>
     <div class="card result" id="out" aria-live="polite"></div>

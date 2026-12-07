@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://tapelistapp.github.io/drywall-calculator/">
 <base target="_blank">
-<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/site.css?v=20261207b">
 <style>
 body{background:var(--card);margin:0}
 .ew{padding:12px}
@@ -17,8 +17,8 @@ body{background:var(--card);margin:0}
 .ef{font-size:12px;color:var(--muted);margin:8px 2px 0} .ef a{color:var(--muted)}
 </style>
 <script>window.CALC = 'drywall'; window.PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dembed%26utm_medium%3Dwidget%26utm_campaign%3Dembed_drywall';</script>
-<script src="/assets/calc.js?v=20261207" defer></script>
-<script src="/assets/ui.js?v=20261207" defer></script>
+<script src="/assets/calc.js?v=20261207b" defer></script>
+<script src="/assets/ui.js?v=20261207b" defer></script>
 </head>
 <body>
 <div class="ew">
@@ -45,7 +45,7 @@ body{background:var(--card);margin:0}
   <p class="ef">Drywall calculator by <a href="https://tapelistapp.github.io/drywall-calculator/?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=embed_drywall">TapeList</a>. The amounts are an estimate: check the label before you buy.</p>
 </div>
 <script>
-(function(){var last=0;function send(){var h=document.documentElement.scrollHeight;if(h!==last){last=h;try{parent.postMessage({tapelistHeight:h,calc:'drywall'},'*');}catch(e){}}}
+(function(){var last=0;function send(){var b=document.body,cs=getComputedStyle(b);var h=Math.ceil(b.getBoundingClientRect().height+parseFloat(cs.marginTop)+parseFloat(cs.marginBottom));if(h!==last){last=h;try{parent.postMessage({tapelistHeight:h,calc:'drywall'},'*');}catch(e){}}}
 window.addEventListener('load',send);new MutationObserver(send).observe(document.body,{childList:true,subtree:true});window.addEventListener('resize',send);})();
 </script>
 </body>

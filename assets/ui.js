@@ -34,26 +34,46 @@
   }
 
   function li(what, sub, qty, cost) {
-    return '<li><span class="what">' + what + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="qty">' + qty +
-      (cost ? '<span class="cost">' + cost + '</span>' : '') + '</span></li>';
+    return '<li><span class="what">' + what + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="qty">' + String(qty).split(' + ').map(function (x) { return '<span class="nw">' + x + '</span>'; }).join(' + ') +
+      (cost ? '<span class="cost"><span class="sr">, </span>' + cost + '</span>' : '') + '</span></li>';
   }
 
   /* Optional prices: the person types their store's prices; nothing is assumed or sent. */
-  function price(id) {
-    var el = $(id); if (!el) return NaN;
-    var t = el.value.replace(/[$\s]/g, '').replace(',', '.');
-    var v = t === '' ? NaN : Number(t);
-    el.classList.toggle('bad', t !== '' && !(v >= 0));
-    return v >= 0 ? v : NaN;
+  var PRICE_IDS = ['p-gal', 'p-qt', 'p-pail', 'p-cgal', 'p-prgal', 'p-prpail'];
+  function parsePrice(raw) {
+    var t = raw.replace(/[$\s]/g, '');
+    if (t === '') return { empty: true };
+    if (/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)) t = t.replace(/,/g, '');      /* 1,299 or 1,299.99 */
+    else if (/^\d*,\d{1,2}$/.test(t)) t = t.replace(',', '.');               /* 54,99 */
+    if (!/^(\d+\.?\d*|\.\d+)$/.test(t)) return { bad: true };
+    var c = Math.round(Number(t) * 100);                                    /* cents */
+    return c <= 10000000 ? { c: c } : { bad: true };
   }
-  function money(x) { return '$' + x.toFixed(2); }
-  function anyPrice() { return ['p-gal', 'p-qt', 'p-pail', 'p-cgal', 'p-prgal', 'p-prpail'].some(function (id) { return $(id) && $(id).value.trim() !== ''; }); }
-  function cost(pack, pr) {
-    var need = [['gal', 'gallon'], ['qt', 'quart'], ['pail', 'pail']], sum = 0, missing = [];
-    need.forEach(function (n) {
-      if (pack[n[0]] > 0) { if (isFinite(pr[n[0]])) sum += pack[n[0]] * pr[n[0]]; else missing.push(n[1]); }
+  function price(id, name) {
+    var el = $(id), p = el ? parsePrice(el.value) : { empty: true };
+    p.name = name; return p;
+  }
+  function checkPrices() {
+    PRICE_IDS.forEach(function (id) {
+      var el = $(id); if (!el) return;
+      var bad = !!parsePrice(el.value).bad;
+      el.classList.toggle('bad', bad);
+      if (bad) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
     });
-    return missing.length ? { ok: false, text: 'add the ' + missing.join(' and ') + ' price' } : { ok: true, sum: sum, text: money(sum) };
+  }
+  function money(c) { return '$' + (c / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function anyPrice() { return PRICE_IDS.some(function (id) { return $(id) && $(id).value.trim() !== ''; }); }
+  function cost(pack, pr) {
+    var sum = 0, add = [], fix = [];
+    ['gal', 'qt', 'pail'].forEach(function (k) {
+      if (!(pack[k] > 0)) return;
+      var p = pr[k];
+      if (p && p.c !== undefined) sum += pack[k] * p.c; else (p && p.bad ? fix : add).push(p ? p.name : k);
+    });
+    var msg = [];
+    if (fix.length) msg.push('fix the ' + fix.join(' and ') + ' price');
+    if (add.length) msg.push('add the ' + add.join(' and ') + (add.length > 1 ? ' prices' : ' price'));
+    return msg.length ? { ok: false, text: msg.join('; ') } : { ok: true, sum: sum, text: money(sum) };
   }
 
   function runPaint() {
@@ -64,9 +84,10 @@
       coats: readInt('coats', 1, 4), ceiling: $('ceil').checked, primer: $('primer').checked });
     var coats = readInt('coats', 1, 4);
     var priced = anyPrice(), costs = [];
-    var pw = { gal: price('p-gal'), qt: price('p-qt'), pail: price('p-pail') };
-    var pc = { gal: isFinite(price('p-cgal')) ? price('p-cgal') : pw.gal, qt: pw.qt, pail: pw.pail };
-    var pp = { gal: price('p-prgal'), qt: NaN, pail: price('p-prpail') };
+    var pw = { gal: price('p-gal', 'paint gallon'), qt: price('p-qt', 'paint quart'), pail: price('p-pail', 'paint pail') };
+    var cg = price('p-cgal', 'ceiling gallon');
+    var pc = { gal: cg.empty ? pw.gal : cg, qt: pw.qt, pail: pw.pail };
+    var pp = { gal: price('p-prgal', 'primer gallon'), qt: null, pail: price('p-prpail', 'primer pail') };
     function c(pack, pr) { if (!priced) return ''; var x = cost(pack, pr); costs.push(x); return x.text; }
     var html = '<h3>What to buy</h3><ul class="buy">';
     html += li('Wall paint', area(r.walls) + ' of wall, ' + coats + (coats === 1 ? ' coat' : ' coats') + ', needs ' + vol(r.wallsL), C.cansText(r.wallsPack), c(r.wallsPack, pw));
@@ -75,7 +96,7 @@
     html += '</ul>';
     if (priced) {
       var all = costs.every(function (x) { return x.ok; });
-      html += '<p class="total"><span>Total, before tax</span><span>' + (all ? money(costs.reduce(function (a, x) { return a + x.sum; }, 0)) : 'add the missing prices') + '</span></p>';
+      html += '<p class="total"><span>Total, before tax</span><span>' + (all ? money(costs.reduce(function (a, x) { return a + x.sum; }, 0)) : '<span class="need">add the missing prices above</span>') + '</span></p>';
     }
     html += '<p class="why"><b>Why this amount?</b> Walls: perimeter ' + (metric ? fmt(r.perim * C.FT, 2) + ' m' : fmt(r.perim, 1) + ' ft') +
       ' × height = ' + area(r.gross) + ', minus doors and windows ' + area(r.openings) + ' = ' + area(r.walls) +
@@ -151,13 +172,13 @@
     try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {}
   }
 
-  var run = function () { (window.CALC === 'drywall' ? runDrywall : runPaint)(); };
+  var run = function () { checkPrices(); (window.CALC === 'drywall' ? runDrywall : runPaint)(); };
   document.addEventListener('DOMContentLoaded', function () {
-    $('u-ft').addEventListener('click', function () { setUnits(false); });
-    $('u-m').addEventListener('click', function () { setUnits(true); });
+    $('u-ft').addEventListener('click', function () { setUnits(false); writeParams(); });
+    $('u-m').addEventListener('click', function () { setUnits(true); writeParams(); });
     document.querySelectorAll('#form input, #form select').forEach(function (el) {
       el.addEventListener('input', run); el.addEventListener('change', run);
-      el.addEventListener('change', writeParams);
+      el.addEventListener('input', writeParams); el.addEventListener('change', writeParams);
     });
     readParams();
     run();

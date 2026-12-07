@@ -151,3 +151,13 @@ footer a { color: var(--muted); }
 .prices .hint { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
 .buy .cost { display: block; font-weight: 600; font-size: 14px; color: var(--muted); text-align: right; }
 .total { display: flex; justify-content: space-between; font-weight: 800; font-size: 18px; padding: 8px 0 14px; border-top: 2px solid var(--line); }
+.prices fieldset { border: 0; margin: 0 0 6px; padding: 0; min-width: 0; }
+.prices legend { font-size: 14px; font-weight: 700; padding: 0; margin: 6px 0 4px; }
+.prices legend small { font-weight: 400; color: var(--muted); }
+.total > span:last-child { text-align: right; }
+.total { gap: 12px; }
+.total .need { font-weight: 600; font-size: 15px; color: var(--muted); }
+.buy .qty { white-space: normal; text-align: right; max-width: 62%; }
+.buy .nw { white-space: nowrap; }
+.buy .what { flex: 1 1 auto; min-width: 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
