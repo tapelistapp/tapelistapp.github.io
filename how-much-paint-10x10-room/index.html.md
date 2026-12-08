@@ -1,12 +1,12 @@
 # How Much Paint for a 10x10 Room? 2 Gallons (2 Coats) | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-10x10-room/
+Source: https://tapelist.app/how-much-paint-10x10-room/
 Updated: 2026-12-05
 
 > A 10x10 bedroom with 8 ft walls, one door and one window needs 2 gallons of wall paint for two coats and 1 gallon of ceiling paint. The math, plus 9 ft walls, one coat and a 10x12 room.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 10 x 10 ft bedroom with 8 ft walls, one door and one window needs **2 gallons** of wall paint for two coats, and **1 gallon** of ceiling paint.
 
@@ -36,7 +36,7 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/ab
 | Two windows | 278 sq ft | 6.18 L: 2 gallons | 1 gallon |
 | 10 x 12 ft, 8 ft walls | 322 sq ft | 7.16 L: 2 gallons | 1 gallon |
 
-New drywall? Prime first: about 1 gallon of primer for the walls of a 10 x 10 room. See [how much primer do I need](https://tapelistapp.github.io/how-much-primer/). Your own room: the [paint calculator](https://tapelistapp.github.io/paint-calculator/).
+New drywall? Prime first: about 1 gallon of primer for the walls of a 10 x 10 room. See [how much primer do I need](https://tapelist.app/how-much-primer/). Your own room: the [paint calculator](https://tapelist.app/paint-calculator/).
 
 ## Video: a 10 x 12 bedroom
 

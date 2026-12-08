@@ -1,12 +1,12 @@
 # How Much Paint for a 10x12 Room? 2 Gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-10x12-room/
+Source: https://tapelist.app/how-much-paint-10x12-room/
 Updated: 2026-12-05
 
 > A 10x12 room with 8 ft walls, one door and one window needs 2 gallons of wall paint for two coats and 1 gallon for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 10 x 12 ft room with 8 ft walls, one door and one window needs **2 gallons** of wall paint for two coats. The ceiling takes 1 gallon.
 
@@ -32,9 +32,9 @@ One door and one window, two coats. Tap a row to open it in the calculator.
 
 | Walls | Wall area | Wall paint | Ceiling |
 | --- | --- | --- | --- |
-| [8 ft](https://tapelistapp.github.io/paint-calculator/?length=10&width=12&height=8&doors=1&windows=1) | 322 sq ft | **2 gallons** | 1 gallon |
-| [9 ft](https://tapelistapp.github.io/paint-calculator/?length=10&width=12&height=9&doors=1&windows=1) | 366 sq ft | **2 gallons + 1 quart** | 1 gallon |
-| [10 ft](https://tapelistapp.github.io/paint-calculator/?length=10&width=12&height=10&doors=1&windows=1) | 410 sq ft | **3 gallons** | 1 gallon |
+| [8 ft](https://tapelist.app/paint-calculator/?length=10&width=12&height=8&doors=1&windows=1) | 322 sq ft | **2 gallons** | 1 gallon |
+| [9 ft](https://tapelist.app/paint-calculator/?length=10&width=12&height=9&doors=1&windows=1) | 366 sq ft | **2 gallons + 1 quart** | 1 gallon |
+| [10 ft](https://tapelist.app/paint-calculator/?length=10&width=12&height=10&doors=1&windows=1) | 410 sq ft | **3 gallons** | 1 gallon |
 
 ## Doors, windows and coats
 
@@ -47,7 +47,7 @@ One door and one window, two coats. Tap a row to open it in the calculator.
 | 2 doors (closet), 2 windows, 2 coats | 292 sq ft | 2 gallons |
 | 1 door, 1 window, 1 coat | 322 sq ft | 1 gallon |
 
-New drywall needs primer first: walls and ceiling of a 10 x 12 room (442 sq ft, one coat, plus 10%) take 5.25 L at 8.6 m² per litre, 2 gallons ([how much primer](https://tapelistapp.github.io/how-much-primer/)). Other sizes: [10x10](https://tapelistapp.github.io/how-much-paint-10x10-room/), [12x12](https://tapelistapp.github.io/how-much-paint-12x12-room/), [16x14](https://tapelistapp.github.io/how-much-paint-16x14-room/), or any room in the [paint calculator](https://tapelistapp.github.io/paint-calculator/).
+New drywall needs primer first: walls and ceiling of a 10 x 12 room (442 sq ft, one coat, plus 10%) take 5.25 L at 8.6 m² per litre, 2 gallons ([how much primer](https://tapelist.app/how-much-primer/)). Other sizes: [10x10](https://tapelist.app/how-much-paint-10x10-room/), [12x12](https://tapelist.app/how-much-paint-12x12-room/), [16x14](https://tapelist.app/how-much-paint-16x14-room/), or any room in the [paint calculator](https://tapelist.app/paint-calculator/).
 
 ## Questions
 

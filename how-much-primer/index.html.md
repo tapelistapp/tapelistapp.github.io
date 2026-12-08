@@ -1,12 +1,12 @@
 # How Much Primer Do I Need? New Drywall, 12x12 Room = 2 Gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-primer/
+Source: https://tapelist.app/how-much-primer/
 Updated: 2026-12-05
 
 > How to work out primer for a room: wall and ceiling area, minus doors and windows, about 350 sq ft per gallon for one coat, plus 10%. New drywall in a 12x12 room takes 2 gallons.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** measure the walls (and the ceiling if it is new drywall too), take off doors and windows, allow about 350 sq ft per gallon for one coat and add 10%. New drywall in a 12 x 12 ft room, walls and ceiling: **2 gallons**.
 
@@ -40,7 +40,7 @@ Walls 8 ft high, one coat, 10% extra. The calculator rounds primer to gallons an
 | 16 x 14 ft | 1 / 2 | 662 sq ft: 3 gallons | 438 sq ft: 2 gallons |
 | 20 x 16 ft | 2 / 3 | 824 sq ft: 3 gallons | 504 sq ft: 2 gallons |
 
-Your own room: the [paint calculator](https://tapelistapp.github.io/paint-calculator/) has a primer switch and shows primer, wall paint and ceiling paint together.
+Your own room: the [paint calculator](https://tapelist.app/paint-calculator/) has a primer switch and shows primer, wall paint and ceiling paint together.
 
 ## Questions
 

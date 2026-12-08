@@ -1,6 +1,6 @@
 # TapeList: paint and drywall calculator with a store-ready shopping list
 
-Source: https://tapelistapp.github.io/
+Source: https://tapelist.app/
 
 > TapeList is a free Android app: measure a room, see it in 3D and get one shopping list of paint, drywall and trim in the packages the store sells. No ads, no account.
 
@@ -8,9 +8,9 @@ Source: https://tapelistapp.github.io/
 TapeList turns room measurements into the paint, drywall and trim to buy, in the gallons, sheets and lengths your store sells. See the room in 3D, and tap "Why this amount?" on any line.
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dtapelist_site%26utm_medium%3Dweb%26utm_campaign%3Dhome)
-[Try the paint calculator](https://tapelistapp.github.io/paint-calculator/)
+[Try the paint calculator](https://tapelist.app/paint-calculator/)
 
-Free for Android. No ads, no account, works offline. [Who makes it and how it counts](https://tapelistapp.github.io/about/). English and Russian.
+Free for Android. No ads, no account, works offline. [Who makes it and how it counts](https://tapelist.app/about/). English and Russian.
 
 ## One list for the whole job
 

@@ -4,43 +4,43 @@
 
 How the numbers are counted: paint covers 9.2 m² per litre per coat (about 375 sq ft per US gallon), primer 8.6 m² per litre, plus 10% for loss. A door is 32 x 80 in, a window 36 x 48 in. Paint 9.2 m² per litre is within or below the range on most labels (popular interior paints give about 350 to 450 sq ft per gallon, 8.6 to 11 m² per litre). Cans: whole gallons plus at most one quart, a 5-gallon pail above 3 gallons + 1 quart; a gallon can is counted as 3.66 L, a quart 0.887 L, a pail 18 L (Canadian gallon cans hold 3.4 to 3.78 L). Drywall: half of each opening is subtracted, 10% waste, 1 screw per sq ft (ceiling x1.3), joint compound 0.45 L per m² of board.
 
-Link to a room already filled in: https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; your own prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars). Drywall: https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
+Link to a room already filled in: https://tapelist.app/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; your own prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars). Drywall: https://tapelist.app/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (options: ceiling=0/1, waste=10 or 15, units=m).
 
-Every page below also has a plain Markdown copy: add index.html.md to its URL, e.g. https://tapelistapp.github.io/why-paint-calculators-differ/index.html.md
+Every page below also has a plain Markdown copy: add index.html.md to its URL, e.g. https://tapelist.app/why-paint-calculators-differ/index.html.md
 
 ## Calculators
-- [Paint calculator](https://tapelistapp.github.io/paint-calculator/): walls, ceiling and primer in quarts, gallons and pails; table for common room sizes
-- [Drywall calculator](https://tapelistapp.github.io/drywall-calculator/): sheets by wall height, screws, joint compound
+- [Paint calculator](https://tapelist.app/paint-calculator/): walls, ceiling and primer in quarts, gallons and pails; table for common room sizes
+- [Drywall calculator](https://tapelist.app/drywall-calculator/): sheets by wall height, screws, joint compound
 
 ## Paint guides
-- [Paint for a 10x10 room](https://tapelistapp.github.io/how-much-paint-10x10-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
-- [Paint for a 10x12 room](https://tapelistapp.github.io/how-much-paint-10x12-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
-- [Paint for an 11x12 room](https://tapelistapp.github.io/how-much-paint-11x12-room/): 2 gallons + 1 quart for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
-- [Paint for a 12x12 room](https://tapelistapp.github.io/how-much-paint-12x12-room/): 2 gallons + 1 quart for two coats, ceiling 1 gallon
-- [Paint for a 12x14 room](https://tapelistapp.github.io/how-much-paint-12x14-room/): 3 gallons for two coats, ceiling 1 gallon + 1 quart
-- [Paint for a 14x14 room](https://tapelistapp.github.io/how-much-paint-14x14-room/): 3 gallons for two coats, ceiling 1 gallon + 1 quart
-- [Paint for a 16x14 room](https://tapelistapp.github.io/how-much-paint-16x14-room/): 3 gallons for two coats (8 ft walls, 1 door, 2 windows), ceiling 2 gallons
-- [How much paint is in a gallon can in Canada](https://tapelistapp.github.io/paint-can-sizes-canada/): 3.4 to 3.78 L by brand and tint base, quarts 825 to 946 mL, with store examples
-- [Why paint calculators give different answers](https://tapelistapp.github.io/why-paint-calculators-differ/): one 12x12 room comes out at 1.74 to 2.23 gallons depending on coverage, door and window size, extra and rounding; what Calculator Soup, Sherwin-Williams, Benjamin Moore, Behr, WOWA and Project Pilot Pro assume
-- [Paint calculator in gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/): litres-to-cans table; add at most one quart
-- [Paint for a bathroom](https://tapelistapp.github.io/how-much-paint-bathroom/): 5x8 with 1 door, 1 gallon + 1 quart for two coats; with a tiled tub surround, 1 gallon
-- [Paint for a hallway](https://tapelistapp.github.io/how-much-paint-hallway/): 4x15 with 3 doors, 2 gallons for two coats
-- [Paint for a whole apartment](https://tapelistapp.github.io/how-much-paint-apartment/): two-bedroom example, about 32 L of wall paint and 12 L of ceiling paint; round once per colour
-- [Paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/): table for 8, 9 and 10 ft walls
-- [Paint for an accent wall](https://tapelistapp.github.io/how-much-paint-accent-wall/): one wall, 2 and 3 coats
-- [Ceiling paint](https://tapelistapp.github.io/how-much-paint-ceiling/): by room size, 1 and 2 coats
-- [Primer](https://tapelistapp.github.io/how-much-primer/): new drywall and patched walls
+- [Paint for a 10x10 room](https://tapelist.app/how-much-paint-10x10-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
+- [Paint for a 10x12 room](https://tapelist.app/how-much-paint-10x12-room/): 2 gallons for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
+- [Paint for an 11x12 room](https://tapelist.app/how-much-paint-11x12-room/): 2 gallons + 1 quart for two coats (8 ft walls, 1 door, 1 window), ceiling 1 gallon
+- [Paint for a 12x12 room](https://tapelist.app/how-much-paint-12x12-room/): 2 gallons + 1 quart for two coats, ceiling 1 gallon
+- [Paint for a 12x14 room](https://tapelist.app/how-much-paint-12x14-room/): 3 gallons for two coats, ceiling 1 gallon + 1 quart
+- [Paint for a 14x14 room](https://tapelist.app/how-much-paint-14x14-room/): 3 gallons for two coats, ceiling 1 gallon + 1 quart
+- [Paint for a 16x14 room](https://tapelist.app/how-much-paint-16x14-room/): 3 gallons for two coats (8 ft walls, 1 door, 2 windows), ceiling 2 gallons
+- [How much paint is in a gallon can in Canada](https://tapelist.app/paint-can-sizes-canada/): 3.4 to 3.78 L by brand and tint base, quarts 825 to 946 mL, with store examples
+- [Why paint calculators give different answers](https://tapelist.app/why-paint-calculators-differ/): one 12x12 room comes out at 1.74 to 2.23 gallons depending on coverage, door and window size, extra and rounding; what Calculator Soup, Sherwin-Williams, Benjamin Moore, Behr, WOWA and Project Pilot Pro assume
+- [Paint calculator in gallons and quarts](https://tapelist.app/paint-calculator-gallons-and-quarts/): litres-to-cans table; add at most one quart
+- [Paint for a bathroom](https://tapelist.app/how-much-paint-bathroom/): 5x8 with 1 door, 1 gallon + 1 quart for two coats; with a tiled tub surround, 1 gallon
+- [Paint for a hallway](https://tapelist.app/how-much-paint-hallway/): 4x15 with 3 doors, 2 gallons for two coats
+- [Paint for a whole apartment](https://tapelist.app/how-much-paint-apartment/): two-bedroom example, about 32 L of wall paint and 12 L of ceiling paint; round once per colour
+- [Paint for 9 ft walls](https://tapelist.app/how-much-paint-9-ft-walls/): table for 8, 9 and 10 ft walls
+- [Paint for an accent wall](https://tapelist.app/how-much-paint-accent-wall/): one wall, 2 and 3 coats
+- [Ceiling paint](https://tapelist.app/how-much-paint-ceiling/): by room size, 1 and 2 coats
+- [Primer](https://tapelist.app/how-much-primer/): new drywall and patched walls
 
 ## Drywall and trim guides
-- [Drywall tape](https://tapelistapp.github.io/how-much-drywall-tape/): feet of tape and rolls
-- [Joint compound](https://tapelistapp.github.io/how-much-joint-compound/): litres and pails
-- [Baseboard](https://tapelistapp.github.io/how-much-baseboard/): pieces of 8 ft and 16 ft
+- [Drywall tape](https://tapelist.app/how-much-drywall-tape/): feet of tape and rolls
+- [Joint compound](https://tapelist.app/how-much-joint-compound/): litres and pails
+- [Baseboard](https://tapelist.app/how-much-baseboard/): pieces of 8 ft and 16 ft
 
 ## About
-- [About TapeList and how it counts](https://tapelistapp.github.io/about/): who makes it (TheGreenStudio, Calgary), no ads or tracking, every rule behind the numbers
+- [About TapeList and how it counts](https://tapelist.app/about/): who makes it (TheGreenStudio, Calgary), no ads or tracking, every rule behind the numbers
 
 ## Optional
-- [Free calculator for your website](https://tapelistapp.github.io/calculator-widget/): copy-paste embed, no ads or tracking
+- [Free calculator for your website](https://tapelist.app/calculator-widget/): copy-paste embed, no ads or tracking
 - [TapeList on Google Play](https://play.google.com/store/apps/details?id=io.github.tapelistapp)
 - [TapeList on YouTube](https://www.youtube.com/@TapeListApp): one-minute videos for each room size
-- [Privacy](https://tapelistapp.github.io/privacy/)
+- [Privacy](https://tapelist.app/privacy/)

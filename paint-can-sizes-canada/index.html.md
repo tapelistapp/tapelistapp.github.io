@@ -1,12 +1,12 @@
 # How Much Paint Is in a Gallon Can in Canada? 3.4 to 3.78 L | TapeList
 
-Source: https://tapelistapp.github.io/paint-can-sizes-canada/
+Source: https://tapelist.app/paint-can-sizes-canada/
 Updated: 2026-12-05
 
 > Canadian gallon paint cans hold 3.4 to 3.78 litres depending on brand and tint base; quarts 825 to 946 mL. Examples from Canadian Tire, RONA, Home Hardware and Home Depot, and what it means for how many cans to buy.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** between about **3.4 and 3.78 litres**, depending on the brand and the tint base. A US gallon is 3.785 L, but many Canadian "gallon" cans of tint base hold less: 3.66, 3.64, 3.6 or 3.4 L. Quarts run from about 825 to 946 mL. The litres are printed on the can.
 
@@ -31,13 +31,13 @@ Fills differ between brands: a white base can be 3.78 L at one store and 3.64 L 
 
 Three 3.78 L cans hold 11.3 L; three 3.40 L cans hold 10.2 L. For a room that needs 10.5 L, that is the difference between enough and a trip back to the store, and the second trip often means a slightly different tint.
 
-- Work out the litres you need first: walls × coats, plus about 10%. The [paint calculator](https://tapelistapp.github.io/paint-calculator/) shows the litres on every line.
+- Work out the litres you need first: walls × coats, plus about 10%. The [paint calculator](https://tapelist.app/paint-calculator/) shows the litres on every line.
 - Then divide by the litres printed on the can you are buying, not by "a gallon".
 - Buy all the cans for one colour at once, and ask the store to tint them together.
 
 ## What TapeList counts
 
-The calculator counts a gallon can as 3.66 L and a quart as 0.887 L, near the middle of what is sold. The 10% it adds to the paint is for cutting in, rollers and touch-ups, so with smaller cans (3.60 or 3.40 L) check the result against the label: you may need one quart more. More on the rules: [how we count](https://tapelistapp.github.io/about/#how-we-count); rounding to cans: [gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/).
+The calculator counts a gallon can as 3.66 L and a quart as 0.887 L, near the middle of what is sold. The 10% it adds to the paint is for cutting in, rollers and touch-ups, so with smaller cans (3.60 or 3.40 L) check the result against the label: you may need one quart more. More on the rules: [how we count](https://tapelist.app/about/#how-we-count); rounding to cans: [gallons and quarts](https://tapelist.app/paint-calculator-gallons-and-quarts/).
 
 ## Questions
 

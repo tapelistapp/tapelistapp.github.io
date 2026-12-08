@@ -1,14 +1,14 @@
 # Drywall Calculator: How Many Sheets of Drywall Do I Need? | TapeList
 
-Source: https://tapelistapp.github.io/drywall-calculator/
+Source: https://tapelist.app/drywall-calculator/
 Updated: 2026-12-05
 
 > Free drywall calculator for a room. Enter the size, doors and windows and get the sheets for walls and ceiling, screws and joint compound, with the math shown.
 
-Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: ceiling=0/1, waste=10 or 15, units=m).
+Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelist.app/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: ceiling=0/1, waste=10 or 15, units=m).
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 Enter the room. You get the sheets for the walls and the ceiling in the size that fits your wall height, the screws and the joint compound.
 
@@ -36,14 +36,14 @@ One door and one window, 10% waste, walls and ceiling.
 
 | Room | Wall sheets | Ceiling sheets (4 x 8) | Screws | Joint compound |
 | --- | --- | --- | --- | --- |
-| [10 x 10 ft, 8 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=10&width=10&height=8&doors=1&windows=1) | 11 of 4 x 8 | 4 | 5 lb box | 1 pail of 17 L |
-| [12 x 12 ft, 8 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1) | 13 of 4 x 8 | 5 | 5 lb box | 2 pails of 17 L |
-| [14 x 12 ft, 8 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=14&width=12&height=8&doors=1&windows=1) | 14 of 4 x 8 | 6 | 5 lb box | 2 pails of 17 L |
-| [16 x 14 ft, 8 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=16&width=14&height=8&doors=1&windows=1) | 16 of 4 x 8 | 8 | 5 lb box | 2 pails of 17 L |
-| [14 x 12 ft, 9 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=14&width=12&height=9&doors=1&windows=1) | 10 of 54 in x 12 ft | 6 | 5 lb box | 2 pails of 17 L |
-| [14 x 12 ft, 10 ft walls](https://tapelistapp.github.io/drywall-calculator/?length=14&width=12&height=10&doors=1&windows=1) | 14 of 4 x 10 | 6 | 5 lb box | 2 pails of 17 L |
+| [10 x 10 ft, 8 ft walls](https://tapelist.app/drywall-calculator/?length=10&width=10&height=8&doors=1&windows=1) | 11 of 4 x 8 | 4 | 5 lb box | 1 pail of 17 L |
+| [12 x 12 ft, 8 ft walls](https://tapelist.app/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1) | 13 of 4 x 8 | 5 | 5 lb box | 2 pails of 17 L |
+| [14 x 12 ft, 8 ft walls](https://tapelist.app/drywall-calculator/?length=14&width=12&height=8&doors=1&windows=1) | 14 of 4 x 8 | 6 | 5 lb box | 2 pails of 17 L |
+| [16 x 14 ft, 8 ft walls](https://tapelist.app/drywall-calculator/?length=16&width=14&height=8&doors=1&windows=1) | 16 of 4 x 8 | 8 | 5 lb box | 2 pails of 17 L |
+| [14 x 12 ft, 9 ft walls](https://tapelist.app/drywall-calculator/?length=14&width=12&height=9&doors=1&windows=1) | 10 of 54 in x 12 ft | 6 | 5 lb box | 2 pails of 17 L |
+| [14 x 12 ft, 10 ft walls](https://tapelist.app/drywall-calculator/?length=14&width=12&height=10&doors=1&windows=1) | 14 of 4 x 10 | 6 | 5 lb box | 2 pails of 17 L |
 
-Tap a room to open it in the calculator. Any room can be linked the same way: `tapelistapp.github.io/drywall-calculator/?length=13&width=11&height=8&doors=1&windows=2` (feet; add `&units=m` for metres, `&ceiling=0` for walls only, `&waste=15` for an L-shaped room).
+Tap a room to open it in the calculator. Any room can be linked the same way: `tapelist.app/drywall-calculator/?length=13&width=11&height=8&doors=1&windows=2` (feet; add `&units=m` for metres, `&ceiling=0` for walls only, `&waste=15` for an L-shaped room).
 
 ## Questions
 
@@ -69,7 +69,7 @@ About 0.45 litres per square metre of board (roughly a 17 L pail for 400 sq ft) 
 
 ## Tape, corner bead, paint and trim too
 
-TapeList is a free Android app that turns the same room into one shopping list: drywall, screws, joint compound, [tape](https://tapelistapp.github.io/how-much-drywall-tape/), corner bead, primer, paint, baseboard and door trim, in the packages the store sells, and every line explains how it was counted. Draw any room shape and place the doors and windows where they are. No ads, no account, works offline.
+TapeList is a free Android app that turns the same room into one shopping list: drywall, screws, joint compound, [tape](https://tapelist.app/how-much-drywall-tape/), corner bead, primer, paint, baseboard and door trim, in the packages the store sells, and every line explains how it was counted. Draw any room shape and place the doors and windows where they are. No ads, no account, works offline.
 
 [Get TapeList on Google Play](https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dtapelist_site%26utm_medium%3Dweb%26utm_campaign%3Ddrywall_calculator)
 

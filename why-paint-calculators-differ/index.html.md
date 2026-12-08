@@ -1,12 +1,12 @@
 # Why Paint Calculators Give Different Answers (2 or 3 Gallons for One Room) | TapeList
 
-Source: https://tapelistapp.github.io/why-paint-calculators-differ/
+Source: https://tapelist.app/why-paint-calculators-differ/
 Updated: 2026-12-07
 
 > The same 12x12 room comes out at 2 gallons, 2 gallons + 1 quart or 3 gallons depending on four guesses: coverage, door and window size, extra, and rounding. What each popular calculator assumes, with sources.
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** every calculator makes four guesses: how far a gallon goes, how big a door and a window are, how much extra to add, and how to round to cans. For one 12x12 room with 8 ft walls, one door, one window and two coats, those guesses alone move the answer between **1.74 and 2.23 gallons**, so you are told to buy 2 gallons, 2 gallons + 1 quart, or 3 gallons.
 
@@ -14,12 +14,12 @@ PaintCare, the US paint recycling nonprofit, says the same on its [list of paint
 
 ## The four guesses
 
-1. **Coverage per gallon.** Labels on popular interior paints give about 350 to 450 sq ft per gallon per coat on a smooth, primed wall ([how we count](https://tapelistapp.github.io/about/#how-we-count)). A calculator that assumes 400 asks for about an eighth (12.5%) less paint than one that assumes 350.
+1. **Coverage per gallon.** Labels on popular interior paints give about 350 to 450 sq ft per gallon per coat on a smooth, primed wall ([how we count](https://tapelist.app/about/#how-we-count)). A calculator that assumes 400 asks for about an eighth (12.5%) less paint than one that assumes 350.
 2. **Door and window size.** Some subtract a 3 x 7 ft door (21 sq ft) and a 3 x 5 ft window (15 sq ft); TapeList subtracts a 32 x 80 in door (about 18 sq ft) and a 36 x 48 in window (12 sq ft). Some ask for the real sizes.
 3. **Extra for cutting in and touch-ups.** TapeList adds 10%. None of the other calculators below states a percentage (Sherwin-Williams suggests having a little more on hand), so their answer can be the bare minimum.
 4. **Rounding to cans.** Some answer in whole cans (WOWA counts 3.78 L cans); others in gallons and quarts.
 
-In Canada there is one more: a "gallon" can holds anywhere from 3.4 to 3.78 litres depending on the brand and base ([can sizes in Canada](https://tapelistapp.github.io/paint-can-sizes-canada/)).
+In Canada there is one more: a "gallon" can holds anywhere from 3.4 to 3.78 litres depending on the brand and base ([can sizes in Canada](https://tapelist.app/paint-can-sizes-canada/)).
 
 ## One room, twelve calculations
 
@@ -42,7 +42,7 @@ A 12 x 12 ft room, 8 ft walls (384 sq ft), one door, one window, two coats. "Nee
 
 The table counts full US gallons. With 3.66 L Canadian gallon cans, 2 gallons + 1 quart holds 8.21 L (2.17 US gal), so the rows that need 2.19 and 2.23 gallons would need 3 gallons.
 
-30 sq ft = a 32 x 80 in door and a 36 x 48 in window, as TapeList counts them; 36 sq ft = a 3 x 7 ft door and a 3 x 5 ft window. The [TapeList calculator for this room](https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1) uses 375 sq ft, our door and window and 10% extra, and counts a gallon can as 3.66 L: it says **2 gallons + 1 quart**.
+30 sq ft = a 32 x 80 in door and a 36 x 48 in window, as TapeList counts them; 36 sq ft = a 3 x 7 ft door and a 3 x 5 ft window. The [TapeList calculator for this room](https://tapelist.app/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1) uses 375 sq ft, our door and window and 10% extra, and counts a gallon can as 3.66 L: it says **2 gallons + 1 quart**.
 
 ## What popular calculators assume
 
@@ -56,7 +56,7 @@ From each calculator's own page, checked December 7, 2026. "Not stated" means th
 | [Behr](https://www.behr.com/consumer/paint-and-stain-calculator) | Coverage, sizes and extra not stated | Gallons + quarts, per coat |
 | [WOWA (Canada)](https://wowa.ca/paint-calculator-canada) | About 400 sq ft per gallon; average door and window sizes (not given); extra not stated | Litres and 3.78 L cans |
 | [Project Pilot Pro](https://www.projectpilotpro.com/tools/paint-calculator) | 350 sq ft per gallon if you don't know (you enter it); 3 x 7 ft door, 3 x 5 ft window; extra not stated | Gallons and quarts; a whole gallon instead of 3 quarts |
-| [TapeList](https://tapelistapp.github.io/paint-calculator/) | 375 sq ft per gallon (9.2 m² per litre); 32 x 80 in door, 36 x 48 in window; 10% extra | Gallons + at most one quart; a 5-gallon pail above 3 gallons + 1 quart |
+| [TapeList](https://tapelist.app/paint-calculator/) | 375 sq ft per gallon (9.2 m² per litre); 32 x 80 in door, 36 x 48 in window; 10% extra | Gallons + at most one quart; a 5-gallon pail above 3 gallons + 1 quart |
 
 ## How to get the right number for your room
 
@@ -64,9 +64,9 @@ From each calculator's own page, checked December 7, 2026. "Not stated" means th
 2. Measure your doors and windows, or at least count them.
 3. Count two coats for a colour change or a patched wall.
 4. Add about 10% for cutting in and touch-ups.
-5. Take the whole gallons you need; if what is left is a quart or less, add one quart, otherwise add another gallon: [gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/).
+5. Take the whole gallons you need; if what is left is a quart or less, add one quart, otherwise add another gallon: [gallons and quarts](https://tapelist.app/paint-calculator-gallons-and-quarts/).
 
-[Open the paint calculator](https://tapelistapp.github.io/paint-calculator/)
+[Open the paint calculator](https://tapelist.app/paint-calculator/)
 
 ## Questions
 

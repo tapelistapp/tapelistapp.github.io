@@ -1,12 +1,12 @@
 # About TapeList: who makes it and how it counts | TapeList
 
-Source: https://tapelistapp.github.io/about/
+Source: https://tapelist.app/about/
 Updated: 2026-12-07
 
 > TapeList is a free, independent paint and drywall calculator made in Calgary by TheGreenStudio. No ads or tracking. The coverage rules, can sizes and waste allowances behind every number.
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 TapeList is a small, independent project by TheGreenStudio in Calgary, Alberta, Canada. It answers one question for a room: what to buy, in the cans, sheets and pieces the store sells.
 
@@ -32,7 +32,7 @@ Every page and the calculators use the same rules. They are working figures base
 | Primer coverage | 8.6 m² per litre, about 350 sq ft per gallon, one coat |
 | Extra for loss | +10% for cutting in, the roller, the tray and touch-ups |
 | Door and window | A door is 32 x 80 in (about 18 sq ft), a window 36 x 48 in (12 sq ft); both are taken off the wall. Some calculators use 3 x 7 ft (21 sq ft) and 3 x 5 ft (15 sq ft); 32 x 80 in is a standard interior door size, and you can enter your own sizes in the app |
-| Cans | A gallon can is counted as 3.66 L, a quart as 0.887 L, a pail as 18 L. Canadian "gallon" cans hold 3.4 to 3.78 L depending on brand and tint base (a US gallon is 3.785 L). With smaller cans (3.60 or 3.40 L) check the litres: you may need one quart more. The calculator rounds up to whole gallons plus at most one quart (two quarts often cost nearly as much as a gallon), and moves to a pail above 3 gallons + 1 quart. Above 3 gallons + 1 quart the pail can leave several litres over. Primer is rounded to whole gallons. See [gallons and quarts](https://tapelistapp.github.io/paint-calculator-gallons-and-quarts/). |
+| Cans | A gallon can is counted as 3.66 L, a quart as 0.887 L, a pail as 18 L. Canadian "gallon" cans hold 3.4 to 3.78 L depending on brand and tint base (a US gallon is 3.785 L). With smaller cans (3.60 or 3.40 L) check the litres: you may need one quart more. The calculator rounds up to whole gallons plus at most one quart (two quarts often cost nearly as much as a gallon), and moves to a pail above 3 gallons + 1 quart. Above 3 gallons + 1 quart the pail can leave several litres over. Primer is rounded to whole gallons. See [gallons and quarts](https://tapelist.app/paint-calculator-gallons-and-quarts/). |
 | Drywall sheets | 4 x 8 ft for 8 ft walls, 54 in x 12 ft for 9 ft walls, 4 x 10 ft hung vertically for 10 ft walls; half of each opening is subtracted; +10% waste (15% for an L-shaped room) |
 | Screws | About 1 per sq ft of board, 30% more on the ceiling, about 238 to a pound (1-1/4 in coarse) |
 | Joint compound | 0.45 L per m² of board (tape coat, two finish coats and loss); 17 L pails and 2 L tubs |
@@ -48,7 +48,7 @@ Store listings in Canada show how different "gallon" and "quart" cans are. Some 
 - Quart cans: 946 mL ([Premier at Canadian Tire](https://www.canadiantire.ca/en/pdp/premier-interior-walls-paint-superior-coverage-flat-quart-0487996p.html)), 825 mL ([Glidden Premium accent base at Home Depot](https://www.homedepot.ca/product/glidden-premium-paint-primer-interior-flat-accent-base-825-ml/1000737150)).
 - Coverage on the label: up to 40 m² for a 3.64 L can (Home Hardware listing above), up to 11 m² for a 946 mL quart (Premier listing above), about 11 m² per litre. That is the best case on a smooth, primed wall; we count 9.2 m² per litre to allow for real walls, rollers and cutting in.
 
-More examples and what they mean: [how much paint is in a gallon can in Canada](https://tapelistapp.github.io/paint-can-sizes-canada/).
+More examples and what they mean: [how much paint is in a gallon can in Canada](https://tapelist.app/paint-can-sizes-canada/).
 
 So TapeList counts a gallon can as 3.66 L and a quart as 0.887 L, near the middle of what is sold. The 10% it adds is for cutting in, rollers and touch-ups, not for smaller cans: if your cans hold less than 3.66 L, check the litres, you may need one quart more. Your can's label wins.
 

@@ -1,14 +1,14 @@
 # Paint Calculator: How Much Paint Do I Need for a Room? | TapeList
 
-Source: https://tapelistapp.github.io/paint-calculator/
+Source: https://tapelist.app/paint-calculator/
 Updated: 2026-12-07
 
 > Free room paint calculator. Enter the room size, doors and windows and get the gallons, quarts and pails to buy for walls, ceiling and primer, with the math shown.
 
-Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; optional prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars).
+Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelist.app/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; optional prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars).
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 Enter the room. You get the cans to buy, gallons, quarts and pails as US and Canadian stores sell them, and how it was counted.
 
@@ -38,16 +38,16 @@ Walls 8 ft high unless noted, two coats, 10% extra, the calculator's default doo
 
 | Room | Doors / windows | Wall area | Wall paint to buy | Ceiling paint |
 | --- | --- | --- | --- | --- |
-| [10 x 10 ft](https://tapelistapp.github.io/paint-calculator/?length=10&width=10&height=8&doors=1&windows=1) | 1 / 1 | 290 sq ft | 2 gallons | 1 gallon |
-| [12 x 12 ft](https://tapelistapp.github.io/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1) | 1 / 1 | 354 sq ft | 2 gallons + 1 quart | 1 gallon |
-| [14 x 12 ft](https://tapelistapp.github.io/paint-calculator/?length=14&width=12&height=8&doors=1&windows=2) | 1 / 2 | 374 sq ft | 3 gallons | 1 gallon + 1 quart |
-| [16 x 14 ft](https://tapelistapp.github.io/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2) | 1 / 2 | 438 sq ft | 3 gallons | 2 gallons |
-| [20 x 16 ft](https://tapelistapp.github.io/paint-calculator/?length=20&width=16&height=8&doors=2&windows=3) | 2 / 3 | 504 sq ft | 3 gallons + 1 quart | 2 gallons |
-| [14 x 12 ft, 9 ft walls](https://tapelistapp.github.io/paint-calculator/?length=14&width=12&height=9&doors=1&windows=2) | 1 / 2 | 426 sq ft | 3 gallons | 1 gallon + 1 quart |
+| [10 x 10 ft](https://tapelist.app/paint-calculator/?length=10&width=10&height=8&doors=1&windows=1) | 1 / 1 | 290 sq ft | 2 gallons | 1 gallon |
+| [12 x 12 ft](https://tapelist.app/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1) | 1 / 1 | 354 sq ft | 2 gallons + 1 quart | 1 gallon |
+| [14 x 12 ft](https://tapelist.app/paint-calculator/?length=14&width=12&height=8&doors=1&windows=2) | 1 / 2 | 374 sq ft | 3 gallons | 1 gallon + 1 quart |
+| [16 x 14 ft](https://tapelist.app/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2) | 1 / 2 | 438 sq ft | 3 gallons | 2 gallons |
+| [20 x 16 ft](https://tapelist.app/paint-calculator/?length=20&width=16&height=8&doors=2&windows=3) | 2 / 3 | 504 sq ft | 3 gallons + 1 quart | 2 gallons |
+| [14 x 12 ft, 9 ft walls](https://tapelist.app/paint-calculator/?length=14&width=12&height=9&doors=1&windows=2) | 1 / 2 | 426 sq ft | 3 gallons | 1 gallon + 1 quart |
 
-Tap a room to open it in the calculator. Any room can be linked the same way: `tapelistapp.github.io/paint-calculator/?length=13&width=11&height=8&doors=1&windows=2` (feet; add `&units=m` for metres, `&coats=1`, `&ceiling=0` or `&primer=1` as needed).
+Tap a room to open it in the calculator. Any room can be linked the same way: `tapelist.app/paint-calculator/?length=13&width=11&height=8&doors=1&windows=2` (feet; add `&units=m` for metres, `&coats=1`, `&ceiling=0` or `&primer=1` as needed).
 
-How the cans are picked: a gallon can is counted as 3.66 L and a quart as 0.887 L ([Canadian cans hold 3.4 to 3.78 L](https://tapelistapp.github.io/paint-can-sizes-canada/)); the calculator rounds up to whole gallons and adds at most one quart. That is why a 14 x 12 room shows 3 gallons: it needs 8.3 L, more than 2 gallons and a quart hold (about 8.2 L).
+How the cans are picked: a gallon can is counted as 3.66 L and a quart as 0.887 L ([Canadian cans hold 3.4 to 3.78 L](https://tapelist.app/paint-can-sizes-canada/)); the calculator rounds up to whole gallons and adds at most one quart. That is why a 14 x 12 room shows 3 gallons: it needs 8.3 L, more than 2 gallons and a quart hold (about 8.2 L).
 
 ## Leftover paint
 
@@ -69,7 +69,7 @@ Yes. A standard door is about 18 sq ft and a window about 12 sq ft. Leaving them
 
 ### How many square feet does a gallon of paint cover?
 
-Labels on popular interior paints give about 350 to 450 sq ft per gallon can per coat on a smooth, primed wall. This calculator uses 375 sq ft (9.2 m² per litre), within or below the range on most labels, to allow for real walls. Rough or fresh drywall takes more; prime it first ([how much primer](https://tapelistapp.github.io/how-much-primer/)).
+Labels on popular interior paints give about 350 to 450 sq ft per gallon can per coat on a smooth, primed wall. This calculator uses 375 sq ft (9.2 m² per litre), within or below the range on most labels, to allow for real walls. Rough or fresh drywall takes more; prime it first ([how much primer](https://tapelist.app/how-much-primer/)).
 
 ### Is the ceiling paint the same?
 
@@ -77,7 +77,7 @@ Use a flat ceiling paint; it is a separate product, so it is a separate line her
 
 ## The whole job in one list
 
-TapeList is a free Android app that does this for every room of a project: paint, primer, drywall, joint compound, [baseboard](https://tapelistapp.github.io/how-much-baseboard/) and door trim, in the packages the store sells. Draw any room shape, place doors, windows and closets where they really are, and turn the room in 3D. No ads, no account, works offline.
+TapeList is a free Android app that does this for every room of a project: paint, primer, drywall, joint compound, [baseboard](https://tapelist.app/how-much-baseboard/) and door trim, in the packages the store sells. Draw any room shape, place doors, windows and closets where they really are, and turn the room in 3D. No ads, no account, works offline.
 
 [Get TapeList on Google Play](https://play.google.com/store/apps/details?id=io.github.tapelistapp&referrer=utm_source%3Dtapelist_site%26utm_medium%3Dweb%26utm_campaign%3Dpaint_calculator)
 

@@ -1,12 +1,12 @@
 # How Much Baseboard Do I Need? 12x12 Room = 7 Pieces of 8 ft | TapeList
 
-Source: https://tapelistapp.github.io/how-much-baseboard/
+Source: https://tapelist.app/how-much-baseboard/
 Updated: 2026-12-05
 
 > How to work out baseboard for a room: wall length minus door openings, plus 10% for cuts and corners, rounded up to whole pieces. A 12x12 room with one door needs 7 pieces of 8 ft.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** add up the wall lengths, take off the door openings, add 10% for cuts and corners, and round up to whole pieces. A 12 x 12 ft room with one door needs **7 pieces of 8 ft**.
 

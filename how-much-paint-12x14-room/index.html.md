@@ -1,12 +1,12 @@
 # How Much Paint for a 12x14 Room? 3 gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-12x14-room/
+Source: https://tapelist.app/how-much-paint-12x14-room/
 Updated: 2026-12-05
 
 > A 12x14 room with 8 ft walls, one door and one window needs 3 gallons of wall paint for two coats and 1 gallon + 1 quart for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 12 x 14 ft room with 8 ft walls, one door and one window needs **3 gallons** of wall paint for two coats (8.58 L). The ceiling takes 1 gallon + 1 quart.
 
@@ -22,7 +22,7 @@ The video plays from YouTube and loads only when you press play.
 
 3. Two coats: 772 sq ft. Add 10% for cutting in, the roller and the tray.
 
-4. About 375 sq ft per gallon (9.2 m² per litre): 8.58 L. In cans: **3 gallons** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelistapp.github.io/paint-can-sizes-canada/)).
+4. About 375 sq ft per gallon (9.2 m² per litre): 8.58 L. In cans: **3 gallons** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelist.app/paint-can-sizes-canada/)).
 
 5. Ceiling: 168 sq ft × 2 coats + 10% = 3.73 L: 1 gallon + 1 quart. A gallon can is about 3.66 L, so a gallon alone is just short.
 
@@ -32,14 +32,14 @@ Tap a row to open it in the calculator.
 
 | Room | Wall area | Litres | Wall paint |
 | --- | --- | --- | --- |
-| [8 ft, 1 door, 1 window](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=8&doors=1&windows=1) | 386 sq ft | 8.58 L | **3 gallons** |
-| [8 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=8&doors=1&windows=2) | 374 sq ft | 8.31 L | **3 gallons** |
-| [8 ft, 2 doors, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=8&doors=2&windows=2) | 356 sq ft | 7.92 L | **2 gallons + 1 quart** |
-| [9 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=9&doors=1&windows=2) | 426 sq ft | 9.47 L | **3 gallons** |
-| [10 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=10&doors=1&windows=2) | 478 sq ft | 10.62 L | **3 gallons** |
-| [8 ft, one coat](https://tapelistapp.github.io/paint-calculator/?length=12&width=14&height=8&doors=1&windows=1&coats=1) | 386 sq ft | 4.29 L | **1 gallon + 1 quart** |
+| [8 ft, 1 door, 1 window](https://tapelist.app/paint-calculator/?length=12&width=14&height=8&doors=1&windows=1) | 386 sq ft | 8.58 L | **3 gallons** |
+| [8 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=12&width=14&height=8&doors=1&windows=2) | 374 sq ft | 8.31 L | **3 gallons** |
+| [8 ft, 2 doors, 2 windows](https://tapelist.app/paint-calculator/?length=12&width=14&height=8&doors=2&windows=2) | 356 sq ft | 7.92 L | **2 gallons + 1 quart** |
+| [9 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=12&width=14&height=9&doors=1&windows=2) | 426 sq ft | 9.47 L | **3 gallons** |
+| [10 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=12&width=14&height=10&doors=1&windows=2) | 478 sq ft | 10.62 L | **3 gallons** |
+| [8 ft, one coat](https://tapelist.app/paint-calculator/?length=12&width=14&height=8&doors=1&windows=1&coats=1) | 386 sq ft | 4.29 L | **1 gallon + 1 quart** |
 
-New drywall needs primer first: walls and ceiling (554 sq ft, one coat, plus 10%) take 6.59 L, 2 gallons ([how much primer](https://tapelistapp.github.io/how-much-primer/)). Ceilings in detail: [how much ceiling paint](https://tapelistapp.github.io/how-much-paint-ceiling/).
+New drywall needs primer first: walls and ceiling (554 sq ft, one coat, plus 10%) take 6.59 L, 2 gallons ([how much primer](https://tapelist.app/how-much-primer/)). Ceilings in detail: [how much ceiling paint](https://tapelist.app/how-much-paint-ceiling/).
 
 ## Questions
 

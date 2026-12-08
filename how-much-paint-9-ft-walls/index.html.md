@@ -1,12 +1,12 @@
 # How Much Paint for 9 ft Walls? 12x12 Room = 3 Gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-9-ft-walls/
+Source: https://tapelist.app/how-much-paint-9-ft-walls/
 Updated: 2026-12-05
 
 > A 12x12 room with 9 ft walls needs 3 gallons of wall paint for two coats; with 8 ft walls it is 2 gallons + 1 quart. Table for 8, 9 and 10 ft walls in five room sizes.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 12 x 12 ft room with 9 ft walls, one door and one window needs **3 gallons** of wall paint for two coats. The same room with 8 ft walls needs 2 gallons + 1 quart. The ceiling does not change: 1 gallon.
 
@@ -38,11 +38,11 @@ Two coats, one door and one window, walls only. Ceiling paint stays the same for
 | 12 x 14 ft | 3 gallons | **3 gallons** | 3 gallons |
 | 14 x 16 ft | 3 gallons | **3 gallons + 1 quart** | 1 pail (5 gal) |
 
-Your own room: the [paint calculator](https://tapelistapp.github.io/paint-calculator/) takes any wall height. A 10 x 10 room in detail: [how much paint for a 10x10 room](https://tapelistapp.github.io/how-much-paint-10x10-room/).
+Your own room: the [paint calculator](https://tapelist.app/paint-calculator/) takes any wall height. A 10 x 10 room in detail: [how much paint for a 10x10 room](https://tapelist.app/how-much-paint-10x10-room/).
 
 ## Drywall for 9 ft walls
 
-For 9 ft walls hang 54 in x 12 ft sheets: two rows make exactly 9 ft, with no 1 ft strip to fill. See the [drywall calculator](https://tapelistapp.github.io/drywall-calculator/).
+For 9 ft walls hang 54 in x 12 ft sheets: two rows make exactly 9 ft, with no 1 ft strip to fill. See the [drywall calculator](https://tapelist.app/drywall-calculator/).
 
 ## Questions
 

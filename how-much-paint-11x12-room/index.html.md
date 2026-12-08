@@ -1,12 +1,12 @@
 # How Much Paint for an 11x12 Room? 2 gallons + 1 quart | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-11x12-room/
+Source: https://tapelist.app/how-much-paint-11x12-room/
 Updated: 2026-12-05
 
 > A 11x12 room with 8 ft walls, one door and one window needs 2 gallons + 1 quart of wall paint for two coats and 1 gallon for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** an 11 x 12 ft room with 8 ft walls, one door and one window needs **2 gallons + 1 quart** of wall paint for two coats (7.51 L). The ceiling takes 1 gallon.
 
@@ -18,7 +18,7 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/ab
 
 3. Two coats: 676 sq ft. Add 10% for cutting in, the roller and the tray.
 
-4. About 375 sq ft per gallon (9.2 m² per litre): 7.51 L. In cans: **2 gallons + 1 quart** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelistapp.github.io/paint-can-sizes-canada/)).
+4. About 375 sq ft per gallon (9.2 m² per litre): 7.51 L. In cans: **2 gallons + 1 quart** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelist.app/paint-can-sizes-canada/)).
 
 5. Ceiling: 132 sq ft × 2 coats + 10% = 2.93 L: 1 gallon.
 
@@ -28,14 +28,14 @@ Tap a row to open it in the calculator.
 
 | Room | Wall area | Litres | Wall paint |
 | --- | --- | --- | --- |
-| [8 ft, 1 door, 1 window](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=8&doors=1&windows=1) | 338 sq ft | 7.51 L | **2 gallons + 1 quart** |
-| [8 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=8&doors=1&windows=2) | 326 sq ft | 7.25 L | **2 gallons** |
-| [8 ft, 2 doors (closet), 2 windows](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=8&doors=2&windows=2) | 308 sq ft | 6.85 L | **2 gallons** |
-| [9 ft, 1 door, 1 window](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=9&doors=1&windows=1) | 384 sq ft | 8.54 L | **3 gallons** |
-| [10 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=10&doors=1&windows=2) | 418 sq ft | 9.29 L | **3 gallons** |
-| [8 ft, one coat](https://tapelistapp.github.io/paint-calculator/?length=11&width=12&height=8&doors=1&windows=1&coats=1) | 338 sq ft | 3.76 L | **1 gallon + 1 quart** |
+| [8 ft, 1 door, 1 window](https://tapelist.app/paint-calculator/?length=11&width=12&height=8&doors=1&windows=1) | 338 sq ft | 7.51 L | **2 gallons + 1 quart** |
+| [8 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=11&width=12&height=8&doors=1&windows=2) | 326 sq ft | 7.25 L | **2 gallons** |
+| [8 ft, 2 doors (closet), 2 windows](https://tapelist.app/paint-calculator/?length=11&width=12&height=8&doors=2&windows=2) | 308 sq ft | 6.85 L | **2 gallons** |
+| [9 ft, 1 door, 1 window](https://tapelist.app/paint-calculator/?length=11&width=12&height=9&doors=1&windows=1) | 384 sq ft | 8.54 L | **3 gallons** |
+| [10 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=11&width=12&height=10&doors=1&windows=2) | 418 sq ft | 9.29 L | **3 gallons** |
+| [8 ft, one coat](https://tapelist.app/paint-calculator/?length=11&width=12&height=8&doors=1&windows=1&coats=1) | 338 sq ft | 3.76 L | **1 gallon + 1 quart** |
 
-New drywall needs primer first: walls and ceiling (470 sq ft, one coat, plus 10%) take 5.59 L, 2 gallons ([how much primer](https://tapelistapp.github.io/how-much-primer/)). Nearby sizes: [10x12](https://tapelistapp.github.io/how-much-paint-10x12-room/), [12x12](https://tapelistapp.github.io/how-much-paint-12x12-room/), or any room in the [paint calculator](https://tapelistapp.github.io/paint-calculator/).
+New drywall needs primer first: walls and ceiling (470 sq ft, one coat, plus 10%) take 5.59 L, 2 gallons ([how much primer](https://tapelist.app/how-much-primer/)). Nearby sizes: [10x12](https://tapelist.app/how-much-paint-10x12-room/), [12x12](https://tapelist.app/how-much-paint-12x12-room/), or any room in the [paint calculator](https://tapelist.app/paint-calculator/).
 
 ## Questions
 

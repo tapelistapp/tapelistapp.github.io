@@ -1,12 +1,12 @@
 # How Much Paint for a 14x14 Room? 3 gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-14x14-room/
+Source: https://tapelist.app/how-much-paint-14x14-room/
 Updated: 2026-12-05
 
 > A 14x14 room with 8 ft walls, one door and one window needs 3 gallons of wall paint for two coats and 1 gallon + 1 quart for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 14 x 14 ft room with 8 ft walls, one door and one window needs **3 gallons** of wall paint for two coats (9.29 L). The ceiling takes 1 gallon + 1 quart.
 
@@ -18,7 +18,7 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/ab
 
 3. Two coats: 836 sq ft. Add 10% for cutting in, the roller and the tray.
 
-4. About 375 sq ft per gallon (9.2 m² per litre): 9.29 L. In cans: **3 gallons** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelistapp.github.io/paint-can-sizes-canada/)).
+4. About 375 sq ft per gallon (9.2 m² per litre): 9.29 L. In cans: **3 gallons** (a gallon can counted as 3.66 L, a quart as 0.887 L; [why](https://tapelist.app/paint-can-sizes-canada/)).
 
 5. Ceiling: 196 sq ft × 2 coats + 10% = 4.35 L: 1 gallon + 1 quart.
 
@@ -28,14 +28,14 @@ Tap a row to open it in the calculator.
 
 | Room | Wall area | Litres | Wall paint |
 | --- | --- | --- | --- |
-| [8 ft, 1 door, 1 window](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=8&doors=1&windows=1) | 418 sq ft | 9.29 L | **3 gallons** |
-| [8 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=8&doors=1&windows=2) | 406 sq ft | 9.02 L | **3 gallons** |
-| [8 ft, 2 doors, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=8&doors=2&windows=2) | 388 sq ft | 8.63 L | **3 gallons** |
-| [9 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=9&doors=1&windows=2) | 462 sq ft | 10.27 L | **3 gallons** |
-| [10 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=10&doors=1&windows=2) | 518 sq ft | 11.51 L | **3 gallons + 1 quart** |
-| [8 ft, one coat](https://tapelistapp.github.io/paint-calculator/?length=14&width=14&height=8&doors=1&windows=1&coats=1) | 418 sq ft | 4.65 L | **2 gallons** |
+| [8 ft, 1 door, 1 window](https://tapelist.app/paint-calculator/?length=14&width=14&height=8&doors=1&windows=1) | 418 sq ft | 9.29 L | **3 gallons** |
+| [8 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=14&width=14&height=8&doors=1&windows=2) | 406 sq ft | 9.02 L | **3 gallons** |
+| [8 ft, 2 doors, 2 windows](https://tapelist.app/paint-calculator/?length=14&width=14&height=8&doors=2&windows=2) | 388 sq ft | 8.63 L | **3 gallons** |
+| [9 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=14&width=14&height=9&doors=1&windows=2) | 462 sq ft | 10.27 L | **3 gallons** |
+| [10 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=14&width=14&height=10&doors=1&windows=2) | 518 sq ft | 11.51 L | **3 gallons + 1 quart** |
+| [8 ft, one coat](https://tapelist.app/paint-calculator/?length=14&width=14&height=8&doors=1&windows=1&coats=1) | 418 sq ft | 4.65 L | **2 gallons** |
 
-New drywall needs primer first: walls and ceiling (614 sq ft, one coat, plus 10%) take 7.30 L, 2 gallons ([how much primer](https://tapelistapp.github.io/how-much-primer/)). Nearby sizes: [12x12](https://tapelistapp.github.io/how-much-paint-12x12-room/), [16x14](https://tapelistapp.github.io/how-much-paint-16x14-room/).
+New drywall needs primer first: walls and ceiling (614 sq ft, one coat, plus 10%) take 7.30 L, 2 gallons ([how much primer](https://tapelist.app/how-much-primer/)). Nearby sizes: [12x12](https://tapelist.app/how-much-paint-12x12-room/), [16x14](https://tapelist.app/how-much-paint-16x14-room/).
 
 ## Questions
 

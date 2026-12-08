@@ -1,12 +1,12 @@
 # How Much Paint for a 16x14 Room? 3 Gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-16x14-room/
+Source: https://tapelist.app/how-much-paint-16x14-room/
 Updated: 2026-12-05
 
 > A 16x14 living room with 8 ft walls, one door and two windows needs 3 gallons of wall paint for two coats and 2 gallons for the ceiling. Table for 8 and 9 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 16 x 14 ft living room with 8 ft walls, one door and two windows needs **3 gallons** of wall paint for two coats. The ceiling takes 2 gallons.
 
@@ -32,14 +32,14 @@ Tap a row to open it in the calculator.
 
 | Room | Wall area | Wall paint | Ceiling |
 | --- | --- | --- | --- |
-| [8 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2) | 438 sq ft | **3 gallons** | 2 gallons |
-| [8 ft, 2 doors, 3 windows](https://tapelistapp.github.io/paint-calculator/?length=16&width=14&height=8&doors=2&windows=3) | 408 sq ft | **3 gallons** | 2 gallons |
-| [9 ft, 1 door, 2 windows](https://tapelistapp.github.io/paint-calculator/?length=16&width=14&height=9&doors=1&windows=2) | 498 sq ft | **3 gallons + 1 quart** | 2 gallons |
-| [8 ft, one coat](https://tapelistapp.github.io/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2&coats=1) | 438 sq ft | **2 gallons** | 1 gallon |
+| [8 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2) | 438 sq ft | **3 gallons** | 2 gallons |
+| [8 ft, 2 doors, 3 windows](https://tapelist.app/paint-calculator/?length=16&width=14&height=8&doors=2&windows=3) | 408 sq ft | **3 gallons** | 2 gallons |
+| [9 ft, 1 door, 2 windows](https://tapelist.app/paint-calculator/?length=16&width=14&height=9&doors=1&windows=2) | 498 sq ft | **3 gallons + 1 quart** | 2 gallons |
+| [8 ft, one coat](https://tapelist.app/paint-calculator/?length=16&width=14&height=8&doors=1&windows=2&coats=1) | 438 sq ft | **2 gallons** | 1 gallon |
 
-An open-plan living room counts only the walls you paint: leave out the open side. Big windows and a patio door take off more: a 6 ft patio door is about 40 sq ft. Count your own room in the [paint calculator](https://tapelistapp.github.io/paint-calculator/).
+An open-plan living room counts only the walls you paint: leave out the open side. Big windows and a patio door take off more: a 6 ft patio door is about 40 sq ft. Count your own room in the [paint calculator](https://tapelist.app/paint-calculator/).
 
-New drywall needs primer first: walls and ceiling of a 16 x 14 room (662 sq ft, one coat, plus 10%) take 7.87 L at 8.6 m² per litre, 3 gallons ([how much primer](https://tapelistapp.github.io/how-much-primer/)). An accent wall in another colour: [paint for an accent wall](https://tapelistapp.github.io/how-much-paint-accent-wall/).
+New drywall needs primer first: walls and ceiling of a 16 x 14 room (662 sq ft, one coat, plus 10%) take 7.87 L at 8.6 m² per litre, 3 gallons ([how much primer](https://tapelist.app/how-much-primer/)). An accent wall in another colour: [paint for an accent wall](https://tapelist.app/how-much-paint-accent-wall/).
 
 ## Questions
 

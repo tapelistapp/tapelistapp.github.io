@@ -1,12 +1,12 @@
 # How Much Drywall Tape Do I Need? About 12 ft per Sheet | TapeList
 
-Source: https://tapelistapp.github.io/how-much-drywall-tape/
+Source: https://tapelist.app/how-much-drywall-tape/
 Updated: 2026-12-05
 
 > About 12 ft of paper tape per 4x8 sheet (0.37 ft per sq ft of board). A 10x10 room with the ceiling needs 148 ft: one 250 ft roll. The math and a table by room size.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** about **0.37 ft of tape per square foot of drywall**. Add up the board on the walls and the ceiling, multiply by 0.37 and round up to rolls. A 10 x 10 ft room, walls and ceiling: 148 ft, **one 250 ft roll**.
 
@@ -42,7 +42,7 @@ Walls 8 ft high, the drywall calculator's default door and windows.
 | 16 x 14 ft | 1 / 2 | 250 ft: one 250 ft roll | 168 ft: one 250 ft roll |
 | 20 x 16 ft | 2 / 3 | 315 ft: one 500 ft roll | 198 ft: one 250 ft roll |
 
-A 16 x 14 room uses almost the whole 250 ft roll: if you tape a closet or patch other walls too, take a 500 ft roll. Sheets, screws and joint compound for your room: the [drywall calculator](https://tapelistapp.github.io/drywall-calculator/).
+A 16 x 14 room uses almost the whole 250 ft roll: if you tape a closet or patch other walls too, take a 500 ft roll. Sheets, screws and joint compound for your room: the [drywall calculator](https://tapelist.app/drywall-calculator/).
 
 ## Questions
 

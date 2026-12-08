@@ -1,12 +1,12 @@
 # How Much Paint for a 12x12 Room? 2 Gallons + 1 Quart | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-12x12-room/
+Source: https://tapelist.app/how-much-paint-12x12-room/
 Updated: 2026-12-05
 
 > A 12x12 room with 8 ft walls, one door and one window needs 2 gallons + 1 quart of wall paint for two coats and 1 gallon for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 12 x 12 ft room with 8 ft walls, one door and one window needs **2 gallons + 1 quart** of wall paint for two coats. The ceiling takes 1 gallon.
 
@@ -47,7 +47,7 @@ One door and one window, walls only. The ceiling is 1 gallon for two coats at an
 | 1 door, 2 windows | 342 sq ft | 2 gallons + 1 quart |
 | 2 doors, 2 windows | 324 sq ft | 2 gallons |
 
-Any other room: the [paint calculator](https://tapelistapp.github.io/paint-calculator/). Smaller rooms: [paint for a 10x10 room](https://tapelistapp.github.io/how-much-paint-10x10-room/). Taller walls: [paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/).
+Any other room: the [paint calculator](https://tapelist.app/paint-calculator/). Smaller rooms: [paint for a 10x10 room](https://tapelist.app/how-much-paint-10x10-room/). Taller walls: [paint for 9 ft walls](https://tapelist.app/how-much-paint-9-ft-walls/).
 
 ## Video: 2 gallons + a quart or 3 gallons?
 
@@ -63,7 +63,7 @@ For two coats on 8 ft walls, no: about 0.55 L short. Add a quart. With two doors
 
 ### How much primer for a 12x12 room?
 
-New drywall, walls and ceiling, one coat: about 5.9 L, 2 gallons. See [how much primer do I need](https://tapelistapp.github.io/how-much-primer/).
+New drywall, walls and ceiling, one coat: about 5.9 L, 2 gallons. See [how much primer do I need](https://tapelist.app/how-much-primer/).
 
 ## Every wall, its own size
 

@@ -1,12 +1,12 @@
 # How Much Paint for a Ceiling? 12x12 = 1 Gallon (2 Coats) | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-ceiling/
+Source: https://tapelist.app/how-much-paint-ceiling/
 Updated: 2026-12-05
 
 > A ceiling up to about 12x12 ft takes 1 gallon of paint for two coats; a 14x16 ceiling takes 2 gallons. Table for seven room sizes, one and two coats.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a ceiling up to 12 x 12 ft takes **1 gallon** for two coats. A 12 x 14 ceiling needs 1 gallon + 1 quart, a 14 x 16 ceiling 2 gallons.
 
@@ -36,7 +36,7 @@ Flat ceiling, 10% extra included.
 | 16 x 20 ft | 320 sq ft | 1 gallon | **2 gallons** |
 | 20 x 20 ft | 400 sq ft | 1 gallon + 1 quart | **3 gallons** |
 
-Walls and ceiling together: the [paint calculator](https://tapelistapp.github.io/paint-calculator/). New drywall ceiling: [how much primer do I need](https://tapelistapp.github.io/how-much-primer/).
+Walls and ceiling together: the [paint calculator](https://tapelist.app/paint-calculator/). New drywall ceiling: [how much primer do I need](https://tapelist.app/how-much-primer/).
 
 ## Video: a 16 x 14 living room
 

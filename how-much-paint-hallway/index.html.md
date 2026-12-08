@@ -1,12 +1,12 @@
 # How Much Paint for a Hallway? 4x15 with 3 Doors: 2 Gallons | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-hallway/
+Source: https://tapelist.app/how-much-paint-hallway/
 Updated: 2026-12-05
 
 > A 4x15 ft hallway with 8 ft walls and three doors needs 2 gallons of wall paint for two coats and 1 gallon for the ceiling. Table for short and long hallways.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 4 x 15 ft hallway with 8 ft walls and three doors needs **2 gallons** of wall paint for two coats. The ceiling takes 1 gallon.
 
@@ -44,7 +44,7 @@ If one end of the hallway is open to a room, leave that wall out: a 4 ft end is 
 
 With 9 ft walls, the 4 x 15 hallway with three doors has 289 sq ft and needs 6.41 L: still 2 gallons. One coat on any hallway in the table fits in 1 gallon.
 
-Count your own hallway in the [paint calculator](https://tapelistapp.github.io/paint-calculator/). Painting the door trim too? See [baseboard and trim](https://tapelistapp.github.io/how-much-baseboard/).
+Count your own hallway in the [paint calculator](https://tapelist.app/paint-calculator/). Painting the door trim too? See [baseboard and trim](https://tapelist.app/how-much-baseboard/).
 
 ## Questions
 

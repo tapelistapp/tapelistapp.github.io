@@ -1,12 +1,12 @@
 # How Much Paint for a Bathroom? 5x8: 1 Gallon + 1 Quart | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-bathroom/
+Source: https://tapelist.app/how-much-paint-bathroom/
 Updated: 2026-12-05
 
 > A 5x8 bathroom with 8 ft walls and one door needs 1 gallon + 1 quart of wall paint for two coats; with a tiled tub surround, 1 gallon. Table for 5x8 to 8x10 bathrooms.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 5 x 8 ft bathroom with 8 ft walls and one door needs **1 gallon + 1 quart** of wall paint for two coats. With a tiled tub surround, **1 gallon** is enough. The ceiling is 1 gallon.
 
@@ -45,7 +45,7 @@ The 5 x 9 room needs 4.58 L: a gallon and a quart hold 4.55 L, just short, so tw
 
 Count only the wall you will paint. A tub surround tiled to about 6 ft covers about 60 sq ft in a 5 x 8 bathroom: the painted wall drops to about 130 sq ft and two coats need 2.89 L, so **1 gallon**. Tile wainscot works the same way: subtract its area. A vanity and a mirror usually stay in the count, because you paint around and behind their edges.
 
-Count your own walls in the [paint calculator](https://tapelistapp.github.io/paint-calculator/). Fresh drywall needs primer first: [how much primer do I need](https://tapelistapp.github.io/how-much-primer/).
+Count your own walls in the [paint calculator](https://tapelist.app/paint-calculator/). Fresh drywall needs primer first: [how much primer do I need](https://tapelist.app/how-much-primer/).
 
 ## Questions
 

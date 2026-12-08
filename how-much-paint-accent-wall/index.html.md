@@ -1,12 +1,12 @@
 # How Much Paint for an Accent Wall? 1 Gallon (2 Coats) | TapeList
 
-Source: https://tapelistapp.github.io/how-much-paint-accent-wall/
+Source: https://tapelist.app/how-much-paint-accent-wall/
 Updated: 2026-12-05
 
 > One accent wall up to 16 x 9 ft takes 1 gallon for two coats. A dark colour with three coats needs 1 gallon + 1 quart, or 2 gallons on a 16 x 9 ft wall. Table by wall size, plus the rest of the room.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** one accent wall up to 16 x 9 ft takes **1 gallon** for two coats. A deep colour that needs three coats: 1 gallon + 1 quart on a 14 x 8 to 16 x 8 ft wall, 2 gallons on a 16 x 9 ft wall.
 
@@ -38,7 +38,7 @@ One wall, no door or window, 10% extra included.
 | 16 x 8 ft | 128 sq ft | 1 gallon | 1 gallon + 1 quart |
 | 16 x 9 ft | 144 sq ft | 1 gallon | 2 gallons |
 
-Whole room: the [paint calculator](https://tapelistapp.github.io/paint-calculator/). Taller walls: [paint for 9 ft walls](https://tapelistapp.github.io/how-much-paint-9-ft-walls/).
+Whole room: the [paint calculator](https://tapelist.app/paint-calculator/). Taller walls: [paint for 9 ft walls](https://tapelist.app/how-much-paint-9-ft-walls/).
 
 ## Questions
 
@@ -60,7 +60,7 @@ Rarely. A quart covers about 80 sq ft for one coat with the extra, just short of
 
 ### Do I need primer under a dark accent color?
 
-On new drywall, yes: prime the whole room first. See [how much primer do I need](https://tapelistapp.github.io/how-much-primer/). On a wall that is already painted, follow the label of your paint.
+On new drywall, yes: prime the whole room first. See [how much primer do I need](https://tapelist.app/how-much-primer/). On a wall that is already painted, follow the label of your paint.
 
 ## Every wall, its own size
 

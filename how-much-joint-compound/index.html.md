@@ -1,12 +1,12 @@
 # How Much Joint Compound Do I Need? 1 Gallon per 90 sq ft | TapeList
 
-Source: https://tapelistapp.github.io/how-much-joint-compound/
+Source: https://tapelist.app/how-much-joint-compound/
 Updated: 2026-12-05
 
 > How to work out joint compound: about 0.042 L per square foot of drywall (1 gallon per 90 sq ft), rounded up to 17 L pails and 2 L tubs. A 12x12 room with the ceiling needs 21.45 L: two pails.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelistapp.github.io/about/) · [How we count](https://tapelistapp.github.io/about/#how-we-count)
+Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** about **0.042 L per square foot of drywall**, or 1 gallon per 90 sq ft, for taping and finishing. A 12 x 12 ft room, walls and ceiling: 21.45 L, **two 17 L pails**. A 10 x 12 ft room: 19.11 L, **1 pail + 2 small tubs**.
 
@@ -57,7 +57,7 @@ If you need a little more than one pail, one or two 2 L tubs cover the rest with
 
 ### What about the tape?
 
-About 0.37 ft of tape per square foot of board: see [how much drywall tape do I need](https://tapelistapp.github.io/how-much-drywall-tape/). The [drywall calculator](https://tapelistapp.github.io/drywall-calculator/) counts sheets, screws and compound for one room; the TapeList app adds the tape.
+About 0.37 ft of tape per square foot of board: see [how much drywall tape do I need](https://tapelist.app/how-much-drywall-tape/). The [drywall calculator](https://tapelist.app/drywall-calculator/) counts sheets, screws and compound for one room; the TapeList app adds the tape.
 
 ## Every room, every material
 
