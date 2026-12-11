@@ -14,7 +14,11 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 Under a minute: the room in the app, the length, the 10% extra and why 6 pieces are not enough.
 
-The video plays from YouTube and loads only when you press play.
+## Video: casing for one door
+
+37 seconds: a 32 x 80 in door with 3 1/4 in casing, two legs and a head, and why it is 2 pieces of 8 ft + 4 ft cut in the store.
+
+The videos play from YouTube and load only when you press play.
 
 ## How to work it out
 

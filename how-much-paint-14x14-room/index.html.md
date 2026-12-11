@@ -10,6 +10,10 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 **Short answer:** a 14 x 14 ft room with 8 ft walls, one door and one window needs **3 gallons** of wall paint for two coats (9.29 L). The ceiling takes 1 gallon + 1 quart.
 
+## Video: paint for a 14 x 14 room
+
+The video plays from YouTube and loads only when you press play.
+
 ## How to work it out
 
 1. Wall area: 14 + 14 + 14 + 14 = 56 ft of wall. 56 ft × 8 ft = 448 sq ft.

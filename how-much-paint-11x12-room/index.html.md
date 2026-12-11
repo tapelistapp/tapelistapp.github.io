@@ -3,12 +3,16 @@
 Source: https://tapelist.app/how-much-paint-11x12-room/
 Updated: 2026-12-05
 
-> A 11x12 room with 8 ft walls, one door and one window needs 2 gallons + 1 quart of wall paint for two coats and 1 gallon for the ceiling. Table for 8, 9 and 10 ft walls.
+> An 11x12 room with 8 ft walls, one door and one window needs 2 gallons + 1 quart of wall paint for two coats and 1 gallon for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
 Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** an 11 x 12 ft room with 8 ft walls, one door and one window needs **2 gallons + 1 quart** of wall paint for two coats (7.51 L). The ceiling takes 1 gallon.
+
+## Video: paint for an 11 x 12 room
+
+The video plays from YouTube and loads only when you press play.
 
 ## How to work it out
 

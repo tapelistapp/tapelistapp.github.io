@@ -18,7 +18,11 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 40 seconds: sheets, screws, joint compound and tape for one room, the numbers from the app.
 
-The videos play from YouTube. The second one loads only when you press play.
+## Video: tape and mud for a 10 x 10 room
+
+42 seconds: walls and ceiling, 405 sq ft, 148 ft of tape and one 17 L pail, the numbers from the app.
+
+The videos play from YouTube. The second and third load only when you press play.
 
 ## How to work it out
 
