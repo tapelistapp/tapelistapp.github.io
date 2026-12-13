@@ -1,12 +1,12 @@
 # How Much Paint for a 10x10 Room? 2 Gallons (2 Coats) | TapeList
 
 Source: https://tapelist.app/how-much-paint-10x10-room/
-Updated: 2026-12-05
+Updated: 2026-12-12
 
 > A 10x10 bedroom with 8 ft walls, one door and one window needs 2 gallons of wall paint for two coats and 1 gallon of ceiling paint. The math, plus 9 ft walls, one coat and a 10x12 room.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 12, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 10 x 10 ft bedroom with 8 ft walls, one door and one window needs **2 gallons** of wall paint for two coats, and **1 gallon** of ceiling paint.
 
@@ -56,9 +56,9 @@ For one coat on the walls, yes: about 3.2 L. For the usual two coats you need ab
 
 With 9 ft walls the same room has about 330 sq ft of wall. Two coats come to 7.34 L: 2 gallons + 1 quart.
 
-### Is one gallon enough for a 10 x 10 room?
+### How much paint for one 10x10 wall?
 
-For one coat on the walls, yes. Most rooms need two coats, especially when the color changes, and that is 2 gallons.
+One 10 x 10 ft wall is 100 sq ft. Two coats plus 10% come to about 2.2 L: 1 gallon. Quarts hold about 0.89 L each, so you would need three, and a gallon usually costs about the same.
 
 ### Gallon or quart for the rest?
 
