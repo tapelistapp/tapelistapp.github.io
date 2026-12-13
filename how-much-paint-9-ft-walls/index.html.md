@@ -12,6 +12,10 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 ## Video: 9 ft walls, 12 x 12 room
 
+## Video: a 20 x 20 garage with 9 ft walls
+
+38 seconds: 672 sq ft of walls, two coats, 14.94 L. Three gallons and a quart hold only 11.9 L, so it is a 5 gallon pail. The ceiling takes 3 gallons.
+
 The videos play from YouTube and load only when you press play.
 
 ## How to work it out

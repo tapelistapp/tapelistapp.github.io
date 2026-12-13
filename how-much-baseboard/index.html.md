@@ -18,6 +18,14 @@ Under a minute: the room in the app, the length, the 10% extra and why 6 pieces 
 
 37 seconds: a 32 x 80 in door with 3 1/4 in casing, two legs and a head, and why it is 2 pieces of 8 ft + 4 ft cut in the store.
 
+## Video: a 10 x 12 room with two doors
+
+38 seconds: 44 ft of walls, minus two 32 in doors, plus 10% = 42.5 ft. Five pieces of 8 ft make only 40 ft, so it is 6.
+
+## Video: quarter round for a 12 x 12 room
+
+39 seconds: 49.9 ft with the extra. By length 7 pieces of 94 in would do, but each wall is cut on its own: a 12 ft wall takes 94 in + 50 in, and the 44 in left is too short for the next wall. So 8 pieces.
+
 The videos play from YouTube and load only when you press play.
 
 ## How to work it out
