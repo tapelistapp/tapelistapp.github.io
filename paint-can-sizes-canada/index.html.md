@@ -17,8 +17,8 @@ Examples from store listings, checked December 2026.
 | Can | Example | Holds |
 | --- | --- | --- |
 | Gallon | [EasyFlow flat white base, Canadian Tire](https://www.canadiantire.ca/en/pdp/easyflow-interior-latex-paint-flat-white-base-3-78-l-1-gallon-0488400p.html) | 3.78 L |
-| Gallon | [Valspar Signature A-base, RONA](https://rona.ca/en/product/valspar-signature-366-l-semi-gloss-tintable-white-a-base-acrylic-interior-paint-and-primer-32075269) | 3.66 L |
-| Gallon | [Beauti-Tone white base, Home Hardware](https://homehardware.ca/en/364l-white-base-pearl-finish-interior-latex-paint/p/1828767) | 3.64 L |
+| Gallon | [Valspar Signature A-base, RONA](https://www.rona.ca/en/product/valspar-signature-interior-paint-and-primer-tintable-base-a-flat-ultra-white-366-l-32075266) | 3.66 L |
+| Gallon | [Beauti-Tone white base, Home Hardware](https://www.homehardware.ca/en/interior-latex-enamel-pearl-paint-tintable-white-364-l/p/1828767) | 3.64 L |
 | Gallon | [Glidden Essentials medium base, Home Depot](https://www.homedepot.ca/product/glidden-essentials-interior-flat-medium-base-3-60l-48108a/1000541479) | 3.60 L |
 | Gallon | [Glidden Essentials accent base, Home Depot](https://www.homedepot.ca/product/glidden-essentials-3-40-l-interior-flat-accent-base-paint-48106/1000541581) | 3.40 L |
 | Quart | [Premier interior walls, Canadian Tire](https://www.canadiantire.ca/en/pdp/premier-interior-walls-paint-superior-coverage-flat-quart-0487996p.html) | 946 mL |
@@ -55,7 +55,7 @@ No. A US gallon is 3.785 L and an imperial gallon 4.546 L, but paint in Canada i
 
 ### How much does a gallon can cover?
 
-Labels say up to about 37 to 40 m² (400 to 430 sq ft) for one coat on a smooth, primed wall, for example [up to 40 m² for a 3.64 L can](https://homehardware.ca/en/364l-white-base-pearl-finish-interior-latex-paint/p/1828767). Real walls take a little more paint; TapeList counts 9.2 m² per litre.
+Labels say up to about 37 to 40 m² (400 to 430 sq ft) for one coat on a smooth, primed wall, for example [up to 40 m² for a 3.64 L can](https://www.homehardware.ca/en/interior-latex-enamel-pearl-paint-tintable-white-364-l/p/1828767). Real walls take a little more paint; TapeList counts 9.2 m² per litre.
 
 ### Why is my quart can only 825 mL?
 

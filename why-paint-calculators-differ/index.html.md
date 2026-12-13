@@ -53,7 +53,7 @@ From each calculator's own page, checked December 7, 2026. "Not stated" means th
 | [Calculator Soup](https://www.calculatorsoup.com/calculators/construction/paint-calculator.php) | 350 to 400 sq ft per gallon (you enter it); 3 x 7 ft door (21 sq ft), 3 x 5 ft window (15 sq ft); extra not stated | Gallons, quarts, litres |
 | [Sherwin-Williams](https://www.sherwin-williams.com/en-us/color/color-tools/paint-calculator) | About 350 to 400 sq ft per gallon, 100 sq ft per quart; suggests having a little more on hand; door and window sizes not stated | Not stated |
 | [Benjamin Moore](https://www.benjaminmoore.com/en-us/paint-calculator) | Two coats, ceiling not included; coverage, sizes and extra not stated | Not stated |
-| [Behr](https://www.behr.com/consumer/paint-and-stain-calculator) | Coverage, sizes and extra not stated | Gallons + quarts, per coat |
+| [Behr](https://www.behr.com/products/paint-calculator) | Coverage, sizes and extra not stated | Gallons + quarts, per coat |
 | [WOWA (Canada)](https://wowa.ca/paint-calculator-canada) | About 400 sq ft per gallon; average door and window sizes (not given); extra not stated | Litres and 3.78 L cans |
 | [Project Pilot Pro](https://www.projectpilotpro.com/tools/paint-calculator) | 350 sq ft per gallon if you don't know (you enter it); 3 x 7 ft door, 3 x 5 ft window; extra not stated | Gallons and quarts; a whole gallon instead of 3 quarts |
 | [TapeList](https://tapelist.app/paint-calculator/) | 375 sq ft per gallon (9.2 m² per litre); 32 x 80 in door, 36 x 48 in window; 10% extra | Gallons + at most one quart; a 5-gallon pail above 3 gallons + 1 quart |
