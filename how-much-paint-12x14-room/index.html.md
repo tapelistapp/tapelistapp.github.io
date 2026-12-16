@@ -12,7 +12,11 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 ## Video: the ceiling of a 12 x 14 room
 
-The video plays from YouTube and loads only when you press play.
+## Video: walls and ceiling of a 12 x 14 room
+
+39 seconds: 386 sq ft of walls, two coats, 8.58 L: 3 gallons. The ceiling, 168 sq ft, needs 3.73 L: 1 gallon + 1 quart.
+
+The videos play from YouTube and load only when you press play.
 
 ## How to work it out
 

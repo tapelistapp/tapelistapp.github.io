@@ -16,6 +16,10 @@ Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · 
 
 38 seconds: 672 sq ft of walls, two coats, 14.94 L. Three gallons and a quart hold only 11.9 L, so it is a 5 gallon pail. The ceiling takes 3 gallons.
 
+## Video: 10 ft walls, 14 x 14 room
+
+41 seconds: 518 sq ft of walls, two coats, 11.51 L. Three gallons are half a litre short, so it is 3 gallons + 1 quart.
+
 The videos play from YouTube and load only when you press play.
 
 ## How to work it out
