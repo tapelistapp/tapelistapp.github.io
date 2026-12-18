@@ -1,12 +1,12 @@
 # How Much Paint for 9 ft Walls? 12x12 Room = 3 Gallons | TapeList
 
 Source: https://tapelist.app/how-much-paint-9-ft-walls/
-Updated: 2026-12-05
+Updated: 2026-12-15
 
 > A 12x12 room with 9 ft walls needs 3 gallons of wall paint for two coats; with 8 ft walls it is 2 gallons + 1 quart. Table for 8, 9 and 10 ft walls in five room sizes.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 15, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 12 x 12 ft room with 9 ft walls, one door and one window needs **3 gallons** of wall paint for two coats. The same room with 8 ft walls needs 2 gallons + 1 quart. The ceiling does not change: 1 gallon.
 

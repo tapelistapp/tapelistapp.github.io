@@ -1,12 +1,12 @@
 # How Much Paint for a 12x14 Room? 3 gallons | TapeList
 
 Source: https://tapelist.app/how-much-paint-12x14-room/
-Updated: 2026-12-05
+Updated: 2026-12-15
 
 > A 12x14 room with 8 ft walls, one door and one window needs 3 gallons of wall paint for two coats and 1 gallon + 1 quart for the ceiling. Table for 8, 9 and 10 ft walls.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 15, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** a 12 x 14 ft room with 8 ft walls, one door and one window needs **3 gallons** of wall paint for two coats (8.58 L). The ceiling takes 1 gallon + 1 quart.
 

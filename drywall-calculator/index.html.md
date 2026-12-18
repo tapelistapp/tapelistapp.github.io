@@ -1,14 +1,14 @@
 # Drywall Calculator: How Many Sheets of Drywall Do I Need? | TapeList
 
 Source: https://tapelist.app/drywall-calculator/
-Updated: 2026-12-05
+Updated: 2026-12-15
 
 > Free drywall calculator for a room. Enter the size, doors and windows and get the sheets for walls and ceiling, screws and joint compound, with the math shown.
 
 Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelist.app/drywall-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: ceiling=0/1, waste=10 or 15, units=m).
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 15, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 Enter the room. You get the sheets for the walls and the ceiling in the size that fits your wall height, the screws and the joint compound.
 

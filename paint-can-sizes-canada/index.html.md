@@ -1,12 +1,12 @@
 # How Much Paint Is in a Gallon Can in Canada? 3.4 to 3.78 L | TapeList
 
 Source: https://tapelist.app/paint-can-sizes-canada/
-Updated: 2026-12-05
+Updated: 2026-12-12
 
 > Canadian gallon paint cans hold 3.4 to 3.78 litres depending on brand and tint base; quarts 825 to 946 mL. Examples from Canadian Tire, RONA, Home Hardware and Home Depot, and what it means for how many cans to buy.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 12, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** between about **3.4 and 3.78 litres**, depending on the brand and the tint base. A US gallon is 3.785 L, but many Canadian "gallon" cans of tint base hold less: 3.66, 3.64, 3.6 or 3.4 L. Quarts run from about 825 to 946 mL. The litres are printed on the can.
 

@@ -1,12 +1,12 @@
 # Why Paint Calculators Give Different Answers (2 or 3 Gallons for One Room) | TapeList
 
 Source: https://tapelist.app/why-paint-calculators-differ/
-Updated: 2026-12-07
+Updated: 2026-12-12
 
 > The same 12x12 room comes out at 2 gallons, 2 gallons + 1 quart or 3 gallons depending on four guesses: coverage, door and window size, extra, and rounding. What each popular calculator assumes, with sources.
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 12, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** every calculator makes four guesses: how far a gallon goes, how big a door and a window are, how much extra to add, and how to round to cans. For one 12x12 room with 8 ft walls, one door, one window and two coats, those guesses alone move the answer between **1.74 and 2.23 gallons**, so you are told to buy 2 gallons, 2 gallons + 1 quart, or 3 gallons.
 

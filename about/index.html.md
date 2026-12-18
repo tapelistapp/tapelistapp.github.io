@@ -1,12 +1,12 @@
 # About TapeList: who makes it and how it counts | TapeList
 
 Source: https://tapelist.app/about/
-Updated: 2026-12-07
+Updated: 2026-12-12
 
 > TapeList is a free, independent paint and drywall calculator made in Calgary by TheGreenStudio. No ads or tracking. The coverage rules, can sizes and waste allowances behind every number.
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 12, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 TapeList is a small, independent project by TheGreenStudio in Calgary, Alberta, Canada. It answers one question for a room: what to buy, in the cans, sheets and pieces the store sells.
 

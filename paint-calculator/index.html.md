@@ -1,14 +1,14 @@
 # Paint Calculator: How Much Paint Do I Need for a Room? | TapeList
 
 Source: https://tapelist.app/paint-calculator/
-Updated: 2026-12-07
+Updated: 2026-12-15
 
 > Free room paint calculator. Enter the room size, doors and windows and get the gallons, quarts and pails to buy for walls, ceiling and primer, with the math shown.
 
 Interactive calculator. To get the answer for a room, open the page with the room in the link, e.g. https://tapelist.app/paint-calculator/?length=12&width=12&height=8&doors=1&windows=1 (feet; options: coats=1..4, ceiling=0/1, primer=0/1, units=m; optional prices for a total: pgal, pqt, ppail, pcgal, prgal, prpail in dollars).
 
 
-Updated December 7, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 15, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 Enter the room. You get the cans to buy, gallons, quarts and pails as US and Canadian stores sell them, and how it was counted.
 

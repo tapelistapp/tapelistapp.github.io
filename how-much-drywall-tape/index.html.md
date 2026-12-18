@@ -1,12 +1,12 @@
 # How Much Drywall Tape Do I Need? About 12 ft per Sheet | TapeList
 
 Source: https://tapelist.app/how-much-drywall-tape/
-Updated: 2026-12-05
+Updated: 2026-12-10
 
 > About 12 ft of paper tape per 4x8 sheet (0.37 ft per sq ft of board). A 10x10 room with the ceiling needs 148 ft: one 250 ft roll. The math and a table by room size.
 
 
-Updated December 5, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
+Updated December 10, 2026 · By [TheGreenStudio](https://tapelist.app/about/) · [How we count](https://tapelist.app/about/#how-we-count)
 
 **Short answer:** about **0.37 ft of tape per square foot of drywall**. Add up the board on the walls and the ceiling, multiply by 0.37 and round up to rolls. A 10 x 10 ft room, walls and ceiling: 148 ft, **one 250 ft roll**.
 
